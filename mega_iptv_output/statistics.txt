@@ -1,16 +1,16 @@
 RU IPTV MEGA PARSER
 ============================================================
-Channels: 12947
-Russian/CIS priority: 494
-Stream URLs: 13637
-Alive stream URLs: 9730
+Channels: 12978
+Russian/CIS priority: 541
+Stream URLs: 13675
+Alive stream URLs: 9829
 Channels with >=12 pool: 0
 Channels with >=12 alive: 0
-Channels with EPG: 12931
-EPG.one matches: 10668
-Teleguide matches: 0
+Channels with EPG: 12962
+EPG.one matches: 10692
+Teleguide matches: 42
 Sources: 1380
-EPG sets: 28
+EPG sets: 29
 
 Target 20k reached: NO
 Russian target 10k reached: NO
