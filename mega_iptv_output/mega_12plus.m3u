@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="1" backup-count="12",News18 India Y
-https://www.youtube.com/@News18Telugu/live
-#EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="2" backup-count="12",News18 India Y [ALT 2]
 https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="2" backup-count="12",News18 India Y [ALT 2]
+https://www.youtube.com/@News18Telugu/live
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="3" backup-count="12",News18 India Y [ALT 3]
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="4" backup-count="12",News18 India Y [ALT 4]
