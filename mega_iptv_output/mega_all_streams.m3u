@@ -1,18 +1,18 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="1" backup-count="9",Russia-24 (1080p)
-http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
+https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="2" backup-count="9",Russia-24 (1080p) [ALT 2]
-https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="3" backup-count="9",Russia-24 (1080p) [ALT 3]
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="4" backup-count="9",Russia-24 (1080p) [ALT 4]
 https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="5" backup-count="9",Russia-24 (1080p) [ALT 5]
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="6" backup-count="9",Russia-24 (1080p) [ALT 6]
-https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
-#EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="7" backup-count="9",Russia-24 (1080p) [ALT 7]
 https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="7" backup-count="9",Russia-24 (1080p) [ALT 7]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="8" backup-count="9",Russia-24 (1080p) [ALT 8]
 http://176.118.197.101/Rossiya24/index.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Russia-24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="News" stream-rank="9" backup-count="9",Russia-24 (1080p) [ALT 9]
@@ -32,19 +32,19 @@ http://46.32.176.50/solnce/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="1" backup-count="4",RBK-TV (576p)
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="2" backup-count="4",RBK-TV (576p) [ALT 2]
-http://176.118.197.101/RBK/index.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="3" backup-count="4",RBK-TV (576p) [ALT 3]
-https://uiptv.do.am/1ufc/701293058/playlist.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="4" backup-count="4",RBK-TV (576p) [ALT 4]
-http://92.50.128.180/utv/1358/index.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="5" backup-count="4",RBK-TV (576p) [ALT 5]
 http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="3" backup-count="4",RBK-TV (576p) [ALT 3]
+http://176.118.197.101/RBK/index.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="4" backup-count="4",RBK-TV (576p) [ALT 4]
+https://uiptv.do.am/1ufc/701293058/playlist.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="RBK-TV (576p)" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Business" stream-rank="5" backup-count="4",RBK-TV (576p) [ALT 5]
+http://92.50.128.180/utv/1358/index.m3u8
 #EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="1" backup-count="3",360° (1080p)
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="2" backup-count="3",360° (1080p) [ALT 2]
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-#EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="3" backup-count="3",360° (1080p) [ALT 3]
+#EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="2" backup-count="3",360° (1080p) [ALT 2]
 https://streaming.thestream.cyou/live/7000.m3u8
+#EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="3" backup-count="3",360° (1080p) [ALT 3]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="2265" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="General" stream-rank="4" backup-count="3",360° (1080p) [ALT 4]
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 #EXTINF:-1 tvg-id="323" tvg-name="2x2 (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" group-title="Entertainment" stream-rank="1" backup-count="3",2x2 (576p)
@@ -58,19 +58,19 @@ http://176.118.197.101/2x2/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (1080p)" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" stream-rank="1" backup-count="3",Carousel (1080p)
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (1080p)" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" stream-rank="2" backup-count="3",Carousel (1080p) [ALT 2]
-https://stream.russian-tv.com/stream?channel=karusel
-#EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (1080p)" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" stream-rank="3" backup-count="3",Carousel (1080p) [ALT 3]
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (1080p)" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" stream-rank="3" backup-count="3",Carousel (1080p) [ALT 3]
+https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (1080p)" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Kids" stream-rank="4" backup-count="3",Carousel (1080p) [ALT 4]
 http://88.212.15.50/live/test_karusel/playlist.m3u8
-#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="1" backup-count="3",Shanson TV (576p)
-http://catchup.videoline.ru/shanson/index.m3u8
-#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="2" backup-count="3",Shanson TV (576p) [ALT 2]
-https://streaming.thestream.cyou/live/7009.m3u8
-#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="3" backup-count="3",Shanson TV (576p) [ALT 3]
-http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="4" backup-count="3",Shanson TV (576p) [ALT 4]
-https://uiptv.do.am/1ufc/602079679/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="1" backup-count="3",RT (720p)
+http://186.33.57.100:8000/play/a2sl/index.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="2" backup-count="3",RT (720p) [ALT 2]
+http://212.5.144.156:8080/rt/index.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="3" backup-count="3",RT (720p) [ALT 3]
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="4" backup-count="3",RT (720p) [ALT 4]
+http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Centr (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Undefined" stream-rank="1" backup-count="3",TV Centr (576p)
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Centr (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Undefined" stream-rank="2" backup-count="3",TV Centr (576p) [ALT 2]
@@ -95,18 +95,32 @@ https://vod.tuva.ru/kinotv/index.m3u8
 http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Kino TV (576p)" tvg-logo="https://i.imgur.com/sMpamNO.png" group-title="Movies" stream-rank="4" backup-count="3",Kino TV (576p) [ALT 4]
 http://31.148.48.15/Kino_TV_HD/index.m3u8
+#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="1" backup-count="3",Shanson TV (576p)
+http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="2" backup-count="3",Shanson TV (576p) [ALT 2]
+https://streaming.thestream.cyou/live/7009.m3u8
+#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="3" backup-count="3",Shanson TV (576p) [ALT 3]
+https://uiptv.do.am/1ufc/602079679/playlist.m3u8
+#EXTINF:-1 tvg-id="Shanson.TV.cz" tvg-name="Shanson TV (576p)" tvg-logo="https://i.imgur.com/Fk4sd8t.png" group-title="Music" stream-rank="4" backup-count="3",Shanson TV (576p) [ALT 4]
+http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="151" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" stream-rank="1" backup-count="2",BRIDGE (576p)
-http://178.134.1.158:8081/BRIDGE/index.m3u8
-#EXTINF:-1 tvg-id="151" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" stream-rank="2" backup-count="2",BRIDGE (576p) [ALT 2]
 http://194.143.148.28:8080/RT_DOC/index.m3u8
-#EXTINF:-1 tvg-id="151" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" stream-rank="3" backup-count="2",BRIDGE (576p) [ALT 3]
+#EXTINF:-1 tvg-id="151" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" stream-rank="2" backup-count="2",BRIDGE (576p) [ALT 2]
 http://58.147.140.106:8000/play/a0hw/index.m3u8
+#EXTINF:-1 tvg-id="151" tvg-name="BRIDGE (576p)" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music" stream-rank="3" backup-count="2",BRIDGE (576p) [ALT 3]
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="1" backup-count="2",RT en Espanol (720p)
+https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="2" backup-count="2",RT en Espanol (720p) [ALT 2]
+https://streaming.thestream.cyou/live/46.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="News" stream-rank="3" backup-count="2",RT en Espanol (720p) [ALT 3]
+https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="RU.TV (1080p)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Music" stream-rank="1" backup-count="2",RU.TV (1080p)
 http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="RU.TV (1080p)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Music" stream-rank="2" backup-count="2",RU.TV (1080p) [ALT 2]
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 tvg-id="8017" tvg-name="RU.TV (1080p)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Music" stream-rank="3" backup-count="2",RU.TV (1080p) [ALT 3]
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="RU.TV (1080p)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Music" stream-rank="3" backup-count="2",RU.TV (1080p) [ALT 3]
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 tvg-id="1395" tvg-name="Bollywood HD (1080p)" tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="Movies" stream-rank="1" backup-count="2",Bollywood HD (1080p)
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="1395" tvg-name="Bollywood HD (1080p)" tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="Movies" stream-rank="2" backup-count="2",Bollywood HD (1080p) [ALT 2]
@@ -119,12 +133,6 @@ https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
 #EXTINF:-1 tvg-id="2670" tvg-name="Channel 12 (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/OA9hm6e.png" group-title="General" stream-rank="3" backup-count="2",Channel 12 (576p) [Geo-blocked] [ALT 3]
 https://streaming.thestream.cyou/live/7004.m3u8
-#EXTINF:-1 tvg-id="Dom.Kino.cz" tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" stream-rank="1" backup-count="2",Dom kino (576p)
-http://185.121.1.163:8083/DomKino/index.m3u8
-#EXTINF:-1 tvg-id="Dom.Kino.cz" tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" stream-rank="2" backup-count="2",Dom kino (576p) [ALT 2]
-https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="Dom.Kino.cz" tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" stream-rank="3" backup-count="2",Dom kino (576p) [ALT 3]
-http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Subbota! (1080p)" tvg-logo="https://i.imgur.com/nsk8PpB.png" group-title="Entertainment" stream-rank="1" backup-count="2",Subbota! (1080p)
 http://217.114.191.150/Subbota/index.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Subbota! (1080p)" tvg-logo="https://i.imgur.com/nsk8PpB.png" group-title="Entertainment" stream-rank="2" backup-count="2",Subbota! (1080p) [ALT 2]
@@ -178,17 +186,21 @@ http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Indiyskoye Kino (576p)" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="Movies" stream-rank="2" backup-count="1",Indiyskoye Kino (576p) [ALT 2]
 http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Kinomix (576p)" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="Movies" stream-rank="1" backup-count="1",Kinomix (576p)
-http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Kinomix (576p)" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="Movies" stream-rank="2" backup-count="1",Kinomix (576p) [ALT 2]
 http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Kinomix (576p)" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="Movies" stream-rank="2" backup-count="1",Kinomix (576p) [ALT 2]
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Kongress TV (1080p)" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="General" stream-rank="1" backup-count="1",Kongress TV (1080p)
+https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Kongress TV (1080p)" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="General" stream-rank="2" backup-count="1",Kongress TV (1080p) [ALT 2]
+https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Match! Ultra (576p)" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-title="Sports" stream-rank="1" backup-count="1",Match! Ultra (576p)
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Match! Ultra (576p)" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-title="Sports" stream-rank="2" backup-count="1",Match! Ultra (576p) [ALT 2]
 http://tv.tuva.ru/machtv/index.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Muzyka 1 [Not 24/7]" tvg-logo="https://i.imgur.com/DIKe5vA.png" group-title="Music" stream-rank="1" backup-count="1",Muzyka 1 [Not 24/7]
-https://kino-1.catcast.tv/content/37742/index.m3u8
-#EXTINF:-1 tvg-id="9180" tvg-name="Muzyka 1 [Not 24/7]" tvg-logo="https://i.imgur.com/DIKe5vA.png" group-title="Music" stream-rank="2" backup-count="1",Muzyka 1 [Not 24/7] [ALT 2]
 https://kino-1.catcast.tv/content/37745/index.m3u8
+#EXTINF:-1 tvg-id="9180" tvg-name="Muzyka 1 [Not 24/7]" tvg-logo="https://i.imgur.com/DIKe5vA.png" group-title="Music" stream-rank="2" backup-count="1",Muzyka 1 [Not 24/7] [ALT 2]
+https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-id="2428" tvg-name="Nano HD (1080p)" tvg-logo="https://i.imgur.com/dYj3XDa.png" group-title="Documentary" stream-rank="1" backup-count="1",Nano HD (1080p)
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="2428" tvg-name="Nano HD (1080p)" tvg-logo="https://i.imgur.com/dYj3XDa.png" group-title="Documentary" stream-rank="2" backup-count="1",Nano HD (1080p) [ALT 2]
@@ -201,18 +213,22 @@ http://31.131.139.253:9002/oplot_hd/index.m3u8
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Prodvizhenie (1080p)" tvg-logo="https://i.imgur.com/KlsnfG9.png" group-title="Undefined" stream-rank="2" backup-count="1",Prodvizhenie (1080p) [ALT 2]
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="Prosveshchenie (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Undefined" stream-rank="1" backup-count="1",Prosveshchenie (576p)
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="Prosveshchenie (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Undefined" stream-rank="2" backup-count="1",Prosveshchenie (576p) [ALT 2]
+https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT Arabic" tvg-logo="https://i.imgur.com/G8vGrn1.png" group-title="News" stream-rank="1" backup-count="1",RT Arabic (1080p)
+https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT Arabic" tvg-logo="https://i.imgur.com/G8vGrn1.png" group-title="News" stream-rank="2" backup-count="1",RT Arabic (1080p) [ALT 2]
+https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="RT Balkan (1080p)" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="News" stream-rank="1" backup-count="1",RT Balkan (1080p)
 https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="RT Balkan (1080p)" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg" group-title="News" stream-rank="2" backup-count="1",RT Balkan (1080p) [ALT 2]
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News (ES)" stream-rank="1" backup-count="1",RT Español G
-https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News (ES)" stream-rank="2" backup-count="1",RT Español G [ALT 2]
-https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 #EXTINF:-1 tvg-id="2301" tvg-name="Shopping Live (720p)" tvg-logo="https://i.imgur.com/EMmGnjV.png" group-title="Shop" stream-rank="1" backup-count="1",Shopping Live (720p)
-http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
-#EXTINF:-1 tvg-id="2301" tvg-name="Shopping Live (720p)" tvg-logo="https://i.imgur.com/EMmGnjV.png" group-title="Shop" stream-rank="2" backup-count="1",Shopping Live (720p) [ALT 2]
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="2301" tvg-name="Shopping Live (720p)" tvg-logo="https://i.imgur.com/EMmGnjV.png" group-title="Shop" stream-rank="2" backup-count="1",Shopping Live (720p) [ALT 2]
+http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Detskoe (1080p)" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Kids" stream-rank="1" backup-count="1",Smotrim 100% Detskoe (1080p)
 https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Detskoe (1080p)" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Kids" stream-rank="2" backup-count="1",Smotrim 100% Detskoe (1080p) [ALT 2]
@@ -226,9 +242,9 @@ https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Klassika (1080p)" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Classic;Movies" stream-rank="2" backup-count="1",Smotrim 100% Klassika (1080p) [ALT 2]
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Lyubov (1080p)" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Series" stream-rank="1" backup-count="1",Smotrim 100% Lyubov (1080p)
-https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
-#EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Lyubov (1080p)" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Series" stream-rank="2" backup-count="1",Smotrim 100% Lyubov (1080p) [ALT 2]
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Lyubov (1080p)" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Series" stream-rank="2" backup-count="1",Smotrim 100% Lyubov (1080p) [ALT 2]
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Muzhskoe (1080p)" tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="Series" stream-rank="1" backup-count="1",Smotrim 100% Muzhskoe (1080p)
 https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Muzhskoe (1080p)" tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="Series" stream-rank="2" backup-count="1",Smotrim 100% Muzhskoe (1080p) [ALT 2]
@@ -237,14 +253,6 @@ https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Smotrim 100% Prazdnik (1080p)" tvg-logo="https://i.imgur.com/NEcqFse.png" group-title="Entertainment" stream-rank="2" backup-count="1",Smotrim 100% Prazdnik (1080p) [ALT 2]
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="Russia Today" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News" stream-rank="1" backup-count="1",Russia Today G
-http://186.33.57.100:8000/play/a2sl/index.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="Russia Today" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News" stream-rank="2" backup-count="1",Russia Today G [ALT 2]
-https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-id="5600" tvg-name="Univer TV (1080p)" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Undefined" stream-rank="1" backup-count="1",Univer TV (1080p)
-https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="5600" tvg-name="Univer TV (1080p)" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Undefined" stream-rank="2" backup-count="1",Univer TV (1080p) [ALT 2]
-https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Vmeste-RF (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/KI1qZNc.png" group-title="Undefined" stream-rank="1" backup-count="1",Vmeste-RF (576p) [Geo-blocked]
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Vmeste-RF (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/KI1qZNc.png" group-title="Undefined" stream-rank="2" backup-count="1",Vmeste-RF (576p) [Geo-blocked] [ALT 2]
@@ -258,31 +266,35 @@ http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="Белгород 24" tvg-logo="https://i.imgur.com/EEirvyx.png" group-title="Russia" stream-rank="2" backup-count="1",Белгород 24 [ALT 2]
 https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 #EXTINF:-1 tvg-id="2476" tvg-name="Красная линия (480p)" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Undefined" stream-rank="1" backup-count="1",Красная линия (480p)
-http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 tvg-id="2476" tvg-name="Красная линия (480p)" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Undefined" stream-rank="2" backup-count="1",Красная линия (480p) [ALT 2]
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
+#EXTINF:-1 tvg-id="2476" tvg-name="Красная линия (480p)" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Undefined" stream-rank="2" backup-count="1",Красная линия (480p) [ALT 2]
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Кубань 24" tvg-logo="https://i.imgur.com/atzrXcz.png" group-title="Russia" stream-rank="1" backup-count="1",Кубань 24 O
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Кубань 24" tvg-logo="https://i.imgur.com/atzrXcz.png" group-title="Russia" stream-rank="2" backup-count="1",Кубань 24 O [ALT 2]
 https://ok.ru/video/4157442498242
 #EXTINF:-1 tvg-id="726" tvg-name="Мир Белагорья (720p) [Geo-blocked]" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" group-title="Undefined" stream-rank="1" backup-count="1",Мир Белагорья (720p) [Geo-blocked]
-http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="726" tvg-name="Мир Белагорья (720p) [Geo-blocked]" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" group-title="Undefined" stream-rank="2" backup-count="1",Мир Белагорья (720p) [Geo-blocked] [ALT 2]
+http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+#EXTINF:-1 tvg-id="5830" tvg-name="Мир Белогорья" tvg-logo="https://i.imgur.com/CCNAg7R.png" group-title="Russia" stream-rank="1" backup-count="1",Мир Белогорья
+http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+#EXTINF:-1 tvg-id="5830" tvg-name="Мир Белогорья" tvg-logo="https://i.imgur.com/CCNAg7R.png" group-title="Russia" stream-rank="2" backup-count="1",Мир Белогорья [ALT 2]
 http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="334" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="Russia" stream-rank="1" backup-count="1",Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
 #EXTINF:-1 tvg-id="334" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="Russia" stream-rank="2" backup-count="1",Москва 24 [ALT 2]
-https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 #EXTINF:-1 tvg-id="1732" tvg-name="Надежда (720p)" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="Religious" stream-rank="1" backup-count="1",Надежда (720p)
 https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-id="1732" tvg-name="Надежда (720p)" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="Religious" stream-rank="2" backup-count="1",Надежда (720p) [ALT 2]
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" group-title="Russia" stream-rank="1" backup-count="1",Нижний Новгород 24
-https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
-#EXTINF:-1 tvg-id="1757" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" group-title="Russia" stream-rank="2" backup-count="1",Нижний Новгород 24 [ALT 2]
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1 tvg-id="1757" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" group-title="Russia" stream-rank="2" backup-count="1",Нижний Новгород 24 [ALT 2]
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
 #EXTINF:-1 tvg-id="711" tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" group-title="Russia" stream-rank="1" backup-count="1",Россия 1
-https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
 #EXTINF:-1 tvg-id="711" tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" group-title="Russia" stream-rank="2" backup-count="1",Россия 1 [ALT 2]
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="Россия-Культура" tvg-logo="https://i.imgur.com/S12gaLc.png" group-title="Russia" stream-rank="1" backup-count="1",Россия-Культура S
@@ -290,7 +302,7 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="Россия-Культура" tvg-logo="https://i.imgur.com/S12gaLc.png" group-title="Russia" stream-rank="2" backup-count="1",Россия-Культура S [ALT 2]
 https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="675" tvg-name="РТР-Планета" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/RTR_Planeta_Europe.png" group-title="Russia" stream-rank="1" backup-count="1",РТР-Планета S
-https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
+https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
 #EXTINF:-1 tvg-id="675" tvg-name="РТР-Планета" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/RTR_Planeta_Europe.png" group-title="Russia" stream-rank="2" backup-count="1",РТР-Планета S [ALT 2]
 https://player.smotrim.ru/iframe/stream/live_id/63251
 #EXTINF:-1 tvg-id="7690" tvg-name="Север" tvg-logo="https://i.imgur.com/sTOQLYl.png" group-title="Russia" stream-rank="1" backup-count="1",Север
@@ -321,14 +333,14 @@ http://catchup.videoline.ru/cinema/playlist.m3u8
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Doctor (576p)" tvg-logo="https://i.imgur.com/VNirxxn.png" group-title="Education;Lifestyle" stream-rank="2" backup-count="1",Doctor (576p) [ALT 2]
 http://31.148.48.15/Doktor/index.m3u8
+#EXTINF:-1 tvg-id="Dom.Kino.cz" tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" stream-rank="1" backup-count="1",Dom kino (576p)
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-id="Dom.Kino.cz" tvg-name="Dom kino (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Movies" stream-rank="2" backup-count="1",Dom kino (576p) [ALT 2]
+http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Kineko (576p)" tvg-logo="https://i.imgur.com/Otfvlmf.png" group-title="Movies" stream-rank="1" backup-count="1",Kineko (576p)
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Kineko (576p)" tvg-logo="https://i.imgur.com/Otfvlmf.png" group-title="Movies" stream-rank="2" backup-count="1",Kineko (576p) [ALT 2]
 http://31.148.48.15/Kineko_HD/index.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Kongress TV (1080p)" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="General" stream-rank="1" backup-count="1",Kongress TV (1080p)
-https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Kongress TV (1080p)" tvg-logo="https://tvcongress.ru/bitrix/templates/mbntheme/img/logo_tvc.svg" group-title="General" stream-rank="2" backup-count="1",Kongress TV (1080p) [ALT 2]
-https://live-3.otcnet.ru/congresstv/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Mosfilm Gold Collection (576p)" tvg-logo="https://i.imgur.com/95Y8jb6.png" group-title="Movies" stream-rank="1" backup-count="1",Mosfilm Gold Collection (576p)
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Mosfilm Gold Collection (576p)" tvg-logo="https://i.imgur.com/95Y8jb6.png" group-title="Movies" stream-rank="2" backup-count="1",Mosfilm Gold Collection (576p) [ALT 2]
@@ -410,7 +422,7 @@ https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="723" tvg-name="Наука (576p)" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="Documentary" stream-rank="2" backup-count="1",Наука (576p) [ALT 2]
 http://31.148.48.15/Nauka_2.0/index.m3u8
 #EXTINF:-1 tvg-id="162" tvg-name="НТВ" tvg-logo="https://i.imgur.com/DtQX5P2.png" group-title="Russia" stream-rank="1" backup-count="1",НТВ S
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
 #EXTINF:-1 tvg-id="162" tvg-name="НТВ" tvg-logo="https://i.imgur.com/DtQX5P2.png" group-title="Russia" stream-rank="2" backup-count="1",НТВ S [ALT 2]
 http://ott-cdn.ucom.am/s17/index.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="ОТР" tvg-logo="https://i.imgur.com/QyZvT3e.png" group-title="Russia" stream-rank="1" backup-count="1",ОТР S
@@ -438,9 +450,13 @@ https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
 #EXTINF:-1 tvg-id="9079" tvg-name="Сибирь 24" tvg-logo="https://i.imgur.com/WxU6QUB.png" group-title="Russia" stream-rank="2" backup-count="1",Сибирь 24 [ALT 2]
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="79" tvg-name="СТС" tvg-logo="https://i.imgur.com/y9bpqUD.png" group-title="Russia" stream-rank="1" backup-count="1",СТС S
-http://tshift-1.telecoma.tv/sts/index.m3u8
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTINF:-1 tvg-id="79" tvg-name="СТС" tvg-logo="https://i.imgur.com/y9bpqUD.png" group-title="Russia" stream-rank="2" backup-count="1",СТС S [ALT 2]
 http://ott-cdn.ucom.am/s52/04.m3u8
+#EXTINF:-1 tvg-id="698" tvg-name="ТВ-3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%A2V3_logo_2023.svg/500px-%D0%A2V3_logo_2023.svg.png" group-title="Russia" stream-rank="1" backup-count="1",ТВ-3 S
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 tvg-id="698" tvg-name="ТВ-3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%A2V3_logo_2023.svg/500px-%D0%A2V3_logo_2023.svg.png" group-title="Russia" stream-rank="2" backup-count="1",ТВ-3 S [ALT 2]
+https://streaming.televizor-24-tochka.ru/live/18.m3u8
 #EXTINF:-1 tvg-id="698" tvg-name="ТВ Центр" tvg-logo="https://i.imgur.com/ZP0D6Rd.png" group-title="Russia" stream-rank="1" backup-count="1",ТВ Центр S
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="698" tvg-name="ТВ Центр" tvg-logo="https://i.imgur.com/ZP0D6Rd.png" group-title="Russia" stream-rank="2" backup-count="1",ТВ Центр S [ALT 2]
@@ -477,6 +493,10 @@ http://31.148.48.15/Poehali/index.m3u8
 http://77.232.131.211/TravelAdventureHD/index.m3u8
 #EXTINF:-1 tvg-id="1035" tvg-name="Travel+Adventure HD (1080p)" tvg-logo="https://i.imgur.com/AlpdXC4.png" group-title="Travel" stream-rank="2" backup-count="1",Travel+Adventure HD (1080p) [ALT 2]
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
+#EXTINF:-1 tvg-id="5600" tvg-name="Univer TV (1080p)" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Undefined" stream-rank="1" backup-count="1",Univer TV (1080p)
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="5600" tvg-name="Univer TV (1080p)" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Undefined" stream-rank="2" backup-count="1",Univer TV (1080p) [ALT 2]
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Vital Drive" tvg-logo="https://i.imgur.com/XoR9zLh.png" group-title="Sports" stream-rank="1" backup-count="1",Vital Drive
 https://autopilot.catcast.tv/content/37909/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Vital Drive" tvg-logo="https://i.imgur.com/XoR9zLh.png" group-title="Sports" stream-rank="2" backup-count="1",Vital Drive [ALT 2]
@@ -729,8 +749,6 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="NTV Mir" tvg-logo="https://i.imgur.com/pUcV46F.png" group-title="Culture" stream-rank="1" backup-count="0",NTV Mir (576p)
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="NTV Sledstviye veli (1080p) [Geo-blocked]" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" group-title="Undefined" stream-rank="1" backup-count="0",NTV Sledstviye veli (1080p) [Geo-blocked]
-https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 #EXTINF:-1 tvg-id="NVKSakha.ru" tvg-name="NVK Sakha" tvg-logo="https://i.imgur.com/LwXNUhf.png" group-title="General" stream-rank="1" backup-count="0",NVK Sakha (1080p)
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 #EXTINF:-1 tvg-id="2419" tvg-name="Okhota i rybalka (576p)" tvg-logo="https://i.imgur.com/nZwBaeW.png" group-title="Outdoor" stream-rank="1" backup-count="0",Okhota i rybalka (576p)
@@ -752,11 +770,11 @@ https://streaming.televizor-24-tochka.ru/live/27.m3u8
 #EXTINF:-1 tvg-id="4512" tvg-name="Pes (1080p)" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" group-title="Series" stream-rank="1" backup-count="0",Pes (1080p)
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
 #EXTINF:-1 tvg-id="Pobeda.cz" tvg-name="Pobeda" tvg-logo="https://i.imgur.com/4KiYSln.png" group-title="Undefined" stream-rank="1" backup-count="0",Pobeda (576p)
-https://streaming.thestream.cyou/live/43.m3u8
+https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 #EXTINF:-1 tvg-id="Prima.cz" tvg-name="Prima" tvg-logo="https://i.imgur.com/33XGMch.png" group-title="Undefined" stream-rank="1" backup-count="0",Prima (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="Prosveshchenie (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Undefined" stream-rank="1" backup-count="0",Prosveshchenie (576p)
-http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="2615" tvg-name="Pro Business" tvg-logo="https://i.imgur.com/1u8KvTD.png" group-title="Business" stream-rank="1" backup-count="0",Pro Business (240p)
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio.1.cz" tvg-name="Radio 1 (720p) [Geo-blocked]" tvg-logo="https://radiopotok.ru/f/station/512/1812.png" group-title="General" stream-rank="1" backup-count="0",Radio 1 (720p) [Geo-blocked]
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 #EXTINF:-1 tvg-id="Radio.dk" tvg-name="Radio Rossii (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png" group-title="General" stream-rank="1" backup-count="0",Radio Rossii (720p)
@@ -768,9 +786,7 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Rossiya 1 Vainah" tvg-logo="https://i.imgur.com/GnbNG0r.png" group-title="General" stream-rank="1" backup-count="0",Rossiya 1 Vainah (480p)
 https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="2295" tvg-name="RT Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Documentary" stream-rank="1" backup-count="0",RT Documentary (1080p)
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT العربية" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News (AR)" stream-rank="1" backup-count="0",RT العربية
-https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-id="648" tvg-name="RTG int." tvg-logo="https://i.imgur.com/ZpUNou4.png" group-title="Travel" stream-rank="1" backup-count="0",RTG int.
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1 tvg-id="S1.ch" tvg-name="S1" tvg-logo="https://i.imgur.com/chNBF5t.png" group-title="Undefined" stream-rank="1" backup-count="0",S1 (1080p)
@@ -805,11 +821,9 @@ https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 tvg-id="Spas.ru@SD" tvg-name="Spas (576p)" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Religious" stream-rank="1" backup-count="0",Spas (576p)
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="Sportivnyy (1080p)" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Sports" stream-rank="1" backup-count="0",Sportivnyy (1080p)
-https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="2145" tvg-name="Star Cinema" tvg-logo="https://i.imgur.com/5sis895.png" group-title="Movies" stream-rank="1" backup-count="0",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Star.Family.cz" tvg-name="Star Family (1080p)" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Movies" stream-rank="1" backup-count="0",Star Family (1080p)
+#EXTINF:-1 tvg-id="2400" tvg-name="Star Family (1080p)" tvg-logo="https://i.imgur.com/eGuGHnZ.png" group-title="Movies" stream-rank="1" backup-count="0",Star Family (1080p)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="Strana FM" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="Music" stream-rank="1" backup-count="0",Strana FM (720p)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
@@ -911,7 +925,7 @@ http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
 #EXTINF:-1 tvg-id="2468" tvg-name="Волга (HD)" tvg-logo="https://i.imgur.com/xHs1pr1.png" group-title="Undefined" stream-rank="1" backup-count="0",Волга (HD)
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
-#EXTINF:-1 tvg-id="GuberniaSamara.ru@SD" tvg-name="Губерния (Самара) (576p)" tvg-logo="https://i.imgur.com/IlL57Rm.png" group-title="General" stream-rank="1" backup-count="0",Губерния (Самара) (576p)
+#EXTINF:-1 tvg-id="1745" tvg-name="Губерния (Самара) (576p)" tvg-logo="https://i.imgur.com/IlL57Rm.png" group-title="General" stream-rank="1" backup-count="0",Губерния (Самара) (576p)
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="6670" tvg-name="Евразия (Орск) (720p)" tvg-logo="https://i.imgur.com/4JUHIVS.png" group-title="General" stream-rank="1" backup-count="0",Евразия (Орск) (720p)
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
@@ -929,15 +943,13 @@ https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="2078" tvg-name="Мир 24 (1080p)" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="News" stream-rank="1" backup-count="0",Мир 24 (1080p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="5830" tvg-name="Мир Белогорья" tvg-logo="https://i.imgur.com/CCNAg7R.png" group-title="Russia" stream-rank="1" backup-count="0",Мир Белогорья
-http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="МТВ (Волгоград) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/pdCAUrP.png" group-title="General" stream-rank="1" backup-count="0",МТВ (Волгоград) (720p) [Not 24/7]
 http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="2448" tvg-name="Муз союз (576p)" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Music;Religious" stream-rank="1" backup-count="0",Муз союз (576p)
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-id="7699" tvg-name="НВК Саха (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/LwXNUhf.png" group-title="General" stream-rank="1" backup-count="0",НВК Саха (1080p) [Not 24/7]
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:-1 tvg-id="698" tvg-name="Ника ТВ (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/dccsFAu.png" group-title="General" stream-rank="1" backup-count="0",Ника ТВ (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="949" tvg-name="Ника ТВ (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/dccsFAu.png" group-title="General" stream-rank="1" backup-count="0",Ника ТВ (576p) [Not 24/7]
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="НТМ (Народное телевидение Мордовии) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/AH50pGT.png" group-title="General" stream-rank="1" backup-count="0",НТМ (Народное телевидение Мордовии) (720p) [Not 24/7]
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
@@ -985,7 +997,7 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="2473" tvg-name="Толк HD (720p)" tvg-logo="https://i.imgur.com/l7JZ79P.png" group-title="News" stream-rank="1" backup-count="0",Толк HD (720p)
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="Три Ангела (720p)" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Religious" stream-rank="1" backup-count="0",Три Ангела (720p)
+#EXTINF:-1 tvg-id="1801" tvg-name="Три Ангела (720p)" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Religious" stream-rank="1" backup-count="0",Три Ангела (720p)
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="2478" tvg-name="Хузур ТВ (1080p) [Not 24/7]" tvg-logo="http://epg.one/img2/2478.png" group-title="Россия" stream-rank="1" backup-count="0",Хузур ТВ (1080p) [Not 24/7]
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
@@ -1151,6 +1163,8 @@ http://176.118.197.101/Nostalgiya/index.m3u8
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="NTV Series (576p)" tvg-logo="https://i.imgur.com/QdVa8tl.png" group-title="Series" stream-rank="1" backup-count="0",NTV Series (576p)
 https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="NTV Sledstviye veli (1080p) [Geo-blocked]" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" group-title="Undefined" stream-rank="1" backup-count="0",NTV Sledstviye veli (1080p) [Geo-blocked]
+https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="NTV Style (576p)" tvg-logo="https://i.imgur.com/rX6K6qT.png" group-title="Lifestyle" stream-rank="1" backup-count="0",NTV Style (576p)
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="NTV Vitrina (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/NTV_logo_2003.svg/1280px-NTV_logo_2003.svg.png" group-title="General" stream-rank="1" backup-count="0",NTV Vitrina (720p)
@@ -1163,8 +1177,6 @@ http://31.148.48.15/O2_HD/index.m3u8
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Perviy Krymskiy" tvg-logo="https://i.imgur.com/i6hg7QG.png" group-title="General" stream-rank="1" backup-count="0",Perviy Krymskiy (720p)
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:-1 tvg-id="2615" tvg-name="Pro Business" tvg-logo="https://i.imgur.com/1u8KvTD.png" group-title="Business" stream-rank="1" backup-count="0",Pro Business (240p)
-https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ProLyubov.ru@SD" tvg-name="Pro Lyubov (1080p)" tvg-logo="https://i.imgur.com/QpIGAT0.png" group-title="Undefined" stream-rank="1" backup-count="0",Pro Lyubov (1080p)
 http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 #EXTINF:-1 tvg-id="Radio.dk" tvg-name="Radio Shanson" tvg-logo="https://i.imgur.com/lbqM3K2.png" group-title="Music" stream-rank="1" backup-count="0",Radio Shanson (720p)
@@ -1197,8 +1209,10 @@ http://31.148.48.15/Sarafan/index.m3u8
 http://31.148.48.15/SONY_SCI_FI/index.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Simferopol 24" tvg-logo="https://i.imgur.com/S2QJ3bc.png" group-title="General" stream-rank="1" backup-count="0",Simferopol 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="SONGTV Russia" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="Music" stream-rank="1" backup-count="0",SONGTV Russia
+#EXTINF:-1 tvg-id="2486" tvg-name="SONGTV Russia" tvg-logo="https://i.imgur.com/nM7LbmV.png" group-title="Music" stream-rank="1" backup-count="0",SONGTV Russia
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="Sportivnyy (1080p)" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Sports" stream-rank="1" backup-count="0",Sportivnyy (1080p)
+https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="6241" tvg-name="START Air (1080p)" tvg-logo="https://images.iptv.rt.ru/images/d60qp8omife4gis72tk0.png" group-title="Movies" stream-rank="1" backup-count="0",START Air (1080p)
 http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="Start Triumf (1080p)" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="Sports" stream-rank="1" backup-count="0",Start Triumf (1080p)
@@ -1213,7 +1227,7 @@ http://31.148.48.15/Sochi_HD/index.m3u8
 http://31.148.48.15/Teleputeshestviya/index.m3u8
 #EXTINF:-1 tvg-id="7632" tvg-name="TERRA (720p)" tvg-logo="https://i.imgur.com/ZxUjCpF.png" group-title="Documentary" stream-rank="1" backup-count="0",TERRA (720p)
 http://31.148.48.15/Terra_HD/index.m3u8
-#EXTINF:-1 tvg-id="Tiji.HD.be" tvg-name="TiJi (576p)" tvg-logo="https://i.imgur.com/QCOUJ30.png" group-title="Kids" stream-rank="1" backup-count="0",TiJi (576p)
+#EXTINF:-1 tvg-id="100054" tvg-name="TiJi (576p)" tvg-logo="https://i.imgur.com/QCOUJ30.png" group-title="Kids" stream-rank="1" backup-count="0",TiJi (576p)
 https://live-3.otcnet.ru/Tiji/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Tochka TV (576p)" tvg-logo="https://i.imgur.com/yyNR5jG.png" group-title="Undefined" stream-rank="1" backup-count="0",Tochka TV (576p)
 http://31.148.48.15/Tochka_TV/index.m3u8
@@ -1243,8 +1257,6 @@ https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
 https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Verba (720p) [Geo-blocked]" tvg-logo="https://bridgemusic.ru/s/img/channels/verba-white.svg" group-title="Music" stream-rank="1" backup-count="0",Verba (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-#EXTINF:-1 tvg-id="125" tvg-name="viju TV1000 action" tvg-logo="https://i.imgur.com/TMmyuzh.png" group-title="Movies" stream-rank="1" backup-count="0",viju TV1000 action (1080p)
-http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Zdorovoe TV (576p)" tvg-logo="https://i.imgur.com/jedtE5l.png" group-title="Lifestyle" stream-rank="1" backup-count="0",Zdorovoe TV (576p)
 http://31.148.48.15/Zdorovoe_TV/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Zhivaya Planeta (576p)" tvg-logo="https://i.imgur.com/onNv1tM.png" group-title="Undefined" stream-rank="1" backup-count="0",Zhivaya Planeta (576p)
@@ -1303,8 +1315,6 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="2141" tvg-name="Спас" tvg-logo="https://i.imgur.com/A6Cqsom.jpeg" group-title="Russia" stream-rank="1" backup-count="0",Спас S
 https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="698" tvg-name="ТВ-3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%A2V3_logo_2023.svg/500px-%D0%A2V3_logo_2023.svg.png" group-title="Russia" stream-rank="1" backup-count="0",ТВ-3 S
-https://streaming.televizor-24-tochka.ru/live/18.m3u8
 #EXTINF:-1 tvg-id="698" tvg-name="ТВК 24 (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png" group-title="Undefined" stream-rank="1" backup-count="0",ТВК 24 (576p)
 https://air.tvk6.ru/tvk24/playlist.m3u8
 #EXTINF:-1 tvg-id="1757" tvg-name="Тольятти 24" tvg-logo="https://i.imgur.com/5jVKopE.png" group-title="Russia" stream-rank="1" backup-count="0",Тольятти 24
@@ -1312,9 +1322,9 @@ https://tvtogliatti24.ru/hls/live1080/index.m3u8
 #EXTINF:-1 tvg-id="9185" tvg-name="Якутия 24" tvg-logo="https://i.imgur.com/2BAQklm.png" group-title="Russia" stream-rank="1" backup-count="0",Якутия 24
 https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="1" backup-count="12",News18 India Y
-https://www.youtube.com/@News18Telugu/live
-#EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="2" backup-count="12",News18 India Y [ALT 2]
 https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="2" backup-count="12",News18 India Y [ALT 2]
+https://www.youtube.com/@News18Telugu/live
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="3" backup-count="12",News18 India Y [ALT 3]
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="News18 India" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="India" stream-rank="4" backup-count="12",News18 India Y [ALT 4]
@@ -1371,44 +1381,30 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 #EXTINF:-1 tvg-id="Kinomir.ch" tvg-name="Mir (576p)" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="General" stream-rank="4" backup-count="3",Mir (576p) [ALT 4]
 https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="1" backup-count="3",RT (720p)
-http://186.33.57.100:8000/play/a2sl/index.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="2" backup-count="3",RT (720p) [ALT 2]
-https://wisewatchoott.wiseplayout.com/RT/master.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="3" backup-count="3",RT (720p) [ALT 3]
-http://212.5.144.156:8080/rt/index.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="4" backup-count="3",RT (720p) [ALT 4]
-http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 tvg-id="ABC.News.ch" tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="Australia" stream-rank="1" backup-count="2",ABC News
 https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
 #EXTINF:-1 tvg-id="ABC.News.ch" tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="Australia" stream-rank="2" backup-count="2",ABC News [ALT 2]
-https://c.mjh.nz/abc-news.m3u8
-#EXTINF:-1 tvg-id="ABC.News.ch" tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="Australia" stream-rank="3" backup-count="2",ABC News [ALT 3]
 https://www.youtube.com/@abcnewsaustralia/live
+#EXTINF:-1 tvg-id="ABC.News.ch" tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="Australia" stream-rank="3" backup-count="2",ABC News [ALT 3]
+https://c.mjh.nz/abc-news.m3u8
 #EXTINF:-1 tvg-id="2133" tvg-name="France 24" tvg-logo="https://i.imgur.com/61MSiq9.png" group-title="France" stream-rank="1" backup-count="2",France 24 Y
 https://www.youtube.com/france24english/live
 #EXTINF:-1 tvg-id="2133" tvg-name="France 24" tvg-logo="https://i.imgur.com/61MSiq9.png" group-title="France" stream-rank="2" backup-count="2",France 24 Y [ALT 2]
-https://www.youtube.com/c/FRANCE24/live
-#EXTINF:-1 tvg-id="2133" tvg-name="France 24" tvg-logo="https://i.imgur.com/61MSiq9.png" group-title="France" stream-rank="3" backup-count="2",France 24 Y [ALT 3]
 https://www.youtube.com/c/france24english/live
+#EXTINF:-1 tvg-id="2133" tvg-name="France 24" tvg-logo="https://i.imgur.com/61MSiq9.png" group-title="France" stream-rank="3" backup-count="2",France 24 Y [ALT 3]
+https://www.youtube.com/c/FRANCE24/live
 #EXTINF:-1 tvg-id="2615" tvg-name="Moskva 24 (1080p)" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="General" stream-rank="1" backup-count="2",Moskva 24 (1080p)
 https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Moskva 24 (1080p)" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="General" stream-rank="2" backup-count="2",Moskva 24 (1080p) [ALT 2]
 https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
 #EXTINF:-1 tvg-id="2615" tvg-name="Moskva 24 (1080p)" tvg-logo="https://i.imgur.com/gXbUMVy.png" group-title="General" stream-rank="3" backup-count="2",Moskva 24 (1080p) [ALT 3]
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:-1 tvg-id="NHKWorld-Japan.au" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="1" backup-count="2",NHK WORLD JAPAN
+#EXTINF:-1 tvg-id="1610" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="1" backup-count="2",NHK WORLD JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorld-Japan.au" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="2" backup-count="2",NHK WORLD JAPAN [ALT 2]
+#EXTINF:-1 tvg-id="1610" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="2" backup-count="2",NHK WORLD JAPAN [ALT 2]
 https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
-#EXTINF:-1 tvg-id="NHKWorld-Japan.au" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="3" backup-count="2",NHK WORLD JAPAN [ALT 3]
+#EXTINF:-1 tvg-id="1610" tvg-name="NHK WORLD JAPAN" tvg-logo="https://i.imgur.com/Mhw1Ihk.png" group-title="日本 / Japan" stream-rank="3" backup-count="2",NHK WORLD JAPAN [ALT 3]
 https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A/live
-#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="1" backup-count="2",RT en Espanol (720p)
-https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="2" backup-count="2",RT en Espanol (720p) [ALT 2]
-https://streaming.thestream.cyou/live/46.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="RT en Espanol (720p)" tvg-logo="http://epg.one/img2/2269.png" group-title="IPTV" stream-rank="3" backup-count="2",RT en Espanol (720p) [ALT 3]
-https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT.World.al" tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" group-title="Turkey" stream-rank="1" backup-count="2",TRT World
 https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT.World.al" tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" group-title="Turkey" stream-rank="2" backup-count="2",TRT World [ALT 2]
@@ -1416,9 +1412,9 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT.World.al" tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" group-title="Turkey" stream-rank="3" backup-count="2",TRT World [ALT 3]
 https://www.youtube.com/channel/UC7fWeaHhqgM4Ry-RMpM2YYw/live
 #EXTINF:-1 tvg-id="8090" tvg-name="Channel One (576p)" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="General" stream-rank="1" backup-count="2",Channel One (576p)
-http://45.153.24.78/1TV/index.m3u8
-#EXTINF:-1 tvg-id="8090" tvg-name="Channel One (576p)" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="General" stream-rank="2" backup-count="2",Channel One (576p) [ALT 2]
 http://178.217.49.7/1/index.m3u8
+#EXTINF:-1 tvg-id="8090" tvg-name="Channel One (576p)" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="General" stream-rank="2" backup-count="2",Channel One (576p) [ALT 2]
+http://45.153.24.78/1TV/index.m3u8
 #EXTINF:-1 tvg-id="8090" tvg-name="Channel One (576p)" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="General" stream-rank="3" backup-count="2",Channel One (576p) [ALT 3]
 http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 #EXTINF:-1 tvg-id="9147" tvg-name="Muz-TV (576p)" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Music" stream-rank="1" backup-count="2",Muz-TV (576p)
@@ -1460,29 +1456,33 @@ https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="BTB (1080p)" tvg-logo="https://btb.j00r.us/images/logo_BTB.webp" group-title="Poland" stream-rank="2" backup-count="1",BTB (1080p) [ALT 2]
 https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Center TV" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="Greece" stream-rank="1" backup-count="1",Center TV
-http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Center TV" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="Greece" stream-rank="2" backup-count="1",Center TV [ALT 2]
 https://eu1.streams.gr:8081/centertv/index.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Center TV" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="Greece" stream-rank="2" backup-count="1",Center TV [ALT 2]
+http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 #EXTINF:-1 tvg-id="8090" tvg-name="Channel One Europa (1080p)" tvg-logo="http://epg.one/img2/8090.png" group-title="IPTV" stream-rank="1" backup-count="1",Channel One Europa (1080p)
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
-#EXTINF:-1 tvg-id="8090" tvg-name="Channel One Europa (1080p)" tvg-logo="http://epg.one/img2/8090.png" group-title="IPTV" stream-rank="2" backup-count="1",Channel One Europa (1080p) [ALT 2]
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-id="8090" tvg-name="Channel One Europa (1080p)" tvg-logo="http://epg.one/img2/8090.png" group-title="IPTV" stream-rank="2" backup-count="1",Channel One Europa (1080p) [ALT 2]
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="India" stream-rank="1" backup-count="1",DD India Y
 https://www.youtube.com/DDIndia/live
 #EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="India" stream-rank="2" backup-count="1",DD India Y [ALT 2]
 https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
+#EXTINF:-1 tvg-id="325" tvg-name="Discovery Channel (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment" stream-rank="1" backup-count="1",Discovery Channel (1080p)
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="325" tvg-name="Discovery Channel (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment" stream-rank="2" backup-count="1",Discovery Channel (1080p) [ALT 2]
+http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="ETV" tvg-logo="https://i.imgur.com/5URjPgG.png" group-title="Estonia" stream-rank="1" backup-count="1",ETV G
-http://sb.err.ee/live/etv.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="ETV" tvg-logo="https://i.imgur.com/5URjPgG.png" group-title="Estonia" stream-rank="2" backup-count="1",ETV G [ALT 2]
 http://sb.err.ee/live/etvpluss.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="ETV" tvg-logo="https://i.imgur.com/5URjPgG.png" group-title="Estonia" stream-rank="2" backup-count="1",ETV G [ALT 2]
+http://sb.err.ee/live/etv.m3u8
 #EXTINF:-1 tvg-id="8090" tvg-name="Euronews Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Euronews_2022.svg/500px-Euronews_2022.svg.png" group-title="Italy" stream-rank="1" backup-count="1",Euronews Italian Y
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="8090" tvg-name="Euronews Italian" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Euronews_2022.svg/500px-Euronews_2022.svg.png" group-title="Italy" stream-rank="2" backup-count="1",Euronews Italian Y [ALT 2]
 https://www.youtube.com/user/euronewsit/live
 #EXTINF:-1 tvg-id="8389" tvg-name="First Music Channel (1080p)" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Music" stream-rank="1" backup-count="1",First Music Channel (1080p)
-http://rtmp.one.by:2300
-#EXTINF:-1 tvg-id="8389" tvg-name="First Music Channel (1080p)" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Music" stream-rank="2" backup-count="1",First Music Channel (1080p) [ALT 2]
 http://rtmp.one.by:1300
+#EXTINF:-1 tvg-id="8389" tvg-name="First Music Channel (1080p)" tvg-logo="https://i.imgur.com/YdyFJrl.png" group-title="Music" stream-rank="2" backup-count="1",First Music Channel (1080p) [ALT 2]
+http://rtmp.one.by:2300
 #EXTINF:-1 tvg-id="GBNews.au" tvg-name="GB News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/500px-GB_News_Logo.svg.png" group-title="UK" stream-rank="1" backup-count="1",GB News
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-id="GBNews.au" tvg-name="GB News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/500px-GB_News_Logo.svg.png" group-title="UK" stream-rank="2" backup-count="1",GB News [ALT 2]
@@ -1491,9 +1491,9 @@ https://www.youtube.com/channel/UC0vn8ISa4LKMunLbzaXLnOQ/live
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Global News" tvg-logo="https://i.imgur.com/IpfmG93.png" group-title="Canada" stream-rank="2" backup-count="1",Global News [ALT 2]
 https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="India Today" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="India" stream-rank="1" backup-count="1",India Today Y
+#EXTINF:-1 tvg-id="100036" tvg-name="India Today" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="India" stream-rank="1" backup-count="1",India Today Y
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="India Today" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="India" stream-rank="2" backup-count="1",India Today Y [ALT 2]
+#EXTINF:-1 tvg-id="100036" tvg-name="India Today" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="India" stream-rank="2" backup-count="1",India Today Y [ALT 2]
 https://www.youtube.com/watch?v=sYZtOFzM78M
 #EXTINF:-1 tvg-id="6185" tvg-name="Russia-K HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Culture" stream-rank="1" backup-count="1",Russia-K HD (1080p)
 https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
@@ -1516,9 +1516,9 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9998400
 #EXTINF:-1 tvg-id="2258" tvg-name="NBC News" tvg-logo="https://i.imgur.com/v48mMRT.png" group-title="USA" stream-rank="2" backup-count="1",NBC News [ALT 2]
 https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
 #EXTINF:-1 tvg-id="8017" tvg-name="Peer Tv Alto Adige" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" group-title="Italy" stream-rank="1" backup-count="1",Peer Tv Alto Adige
-https://iptv.peer.biz/live/peertv-it.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Peer Tv Alto Adige" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" group-title="Italy" stream-rank="2" backup-count="1",Peer Tv Alto Adige [ALT 2]
 https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Peer Tv Alto Adige" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png" group-title="Italy" stream-rank="2" backup-count="1",Peer Tv Alto Adige [ALT 2]
+https://iptv.peer.biz/live/peertv-it.m3u8
 #EXTINF:-1 tvg-id="3113" tvg-name="RTL Télé Lëtzebuerg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/RTL_Luxembourg_2023.svg/500px-RTL_Luxembourg_2023.svg.png" group-title="Luxembourg" stream-rank="1" backup-count="1",RTL Télé Lëtzebuerg
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 #EXTINF:-1 tvg-id="3113" tvg-name="RTL Télé Lëtzebuerg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/RTL_Luxembourg_2023.svg/500px-RTL_Luxembourg_2023.svg.png" group-title="Luxembourg" stream-rank="2" backup-count="1",RTL Télé Lëtzebuerg [ALT 2]
@@ -1536,9 +1536,9 @@ http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1 tvg-id="8900" tvg-name="U (720p)" tvg-logo="https://i.imgur.com/KDZvt0Q.png" group-title="Entertainment" stream-rank="2" backup-count="1",U (720p) [ALT 2]
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 tvg-id="8389" tvg-name="WeatherNation" tvg-logo="https://graph.facebook.com/WeatherNation/picture?width=200&height=200" group-title="USA" stream-rank="1" backup-count="1",WeatherNation
-https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="WeatherNation" tvg-logo="https://graph.facebook.com/WeatherNation/picture?width=200&height=200" group-title="USA" stream-rank="2" backup-count="1",WeatherNation [ALT 2]
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d2cb7ac552e3773bc48982e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1028-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcca8395-396e-4be0-9049-564f29c5ac9b
+#EXTINF:-1 tvg-id="8389" tvg-name="WeatherNation" tvg-logo="https://graph.facebook.com/WeatherNation/picture?width=200&height=200" group-title="USA" stream-rank="2" backup-count="1",WeatherNation [ALT 2]
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
 #EXTINF:-1 tvg-id="wionews.com" tvg-name="WION" tvg-logo="https://i.imgur.com/E8MCz6e.png" group-title="India" stream-rank="1" backup-count="1",WION Y
 https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live
 #EXTINF:-1 tvg-id="wionews.com" tvg-name="WION" tvg-logo="https://i.imgur.com/E8MCz6e.png" group-title="India" stream-rank="2" backup-count="1",WION Y [ALT 2]
@@ -1645,7 +1645,7 @@ https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
 https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
 #EXTINF:-1 tvg-id="2351" tvg-name="Russia-1 +6 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="General" stream-rank="1" backup-count="0",Russia-1 +6 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 tvg-id="9180" tvg-name="Russia-1 +7 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="General" stream-rank="1" backup-count="0",Russia-1 +7 (1080p)
+#EXTINF:-1 tvg-id="7989" tvg-name="Russia-1 +7 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="General" stream-rank="1" backup-count="0",Russia-1 +7 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Russia-1 +8 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="General" stream-rank="1" backup-count="0",Russia-1 +8 (1080p)
 https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
@@ -1779,6 +1779,8 @@ https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadat
 https://mbnvvideoingest-i.akamaihd.net/hls/live/1004673/MBNV_ALHURRA_MAIN/playlist.m3u8
 #EXTINF:-1 tvg-id="AlhurraTVIraq.iq" tvg-name="Al-Hurra Iraq" tvg-logo="https://i.imgur.com/mXBZEQP.png" group-title="Iraq" stream-rank="1" backup-count="0",Al-Hurra Iraq
 https://mbnvvideoingest-i.akamaihd.net/hls/live/1004674/MBNV_ALHURRA_IRAQ/playlist.m3u8
+#EXTINF:-1 tvg-id="T.HD.al" tvg-name="Al Ittihad" tvg-logo="https://vimg.ipko.tv/logo/color/thd.png" group-title="Lebanon" stream-rank="1" backup-count="0",Al Ittihad
+http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-id="2131" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/BB93NQP.png" group-title="News" stream-rank="1" backup-count="0",Al Jazeera
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="2131" tvg-name="Al Jazeera 2" tvg-logo="https://i.imgur.com/BB93NQP.png" group-title="Qatar" stream-rank="1" backup-count="0",Al Jazeera 2
@@ -1931,26 +1933,32 @@ https://www.youtube.com/channel/UC6YundoLrEuBJaPp_oEPWaA/live
 https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="Bashkortostan 24 (1080p)" tvg-logo="https://i.imgur.com/s34Wtz6.png" group-title="General" stream-rank="1" backup-count="0",Bashkortostan 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="BBC Asian Network" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcasiannet-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Asian Network
+https://lsn.lv/bbcradio.m3u8?station=bbc_asian_network&bitrate=320000
 #EXTINF:-1 tvg-id="BBCDrama.au" tvg-name="BBC Drama" tvg-logo="https://i.imgur.com/hY1M4hL.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",BBC Drama
 https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="BBC Drama – Pluto TV" tvg-logo="https://i.imgur.com/CrAqXHJ.png" group-title="VOD Italy" stream-rank="1" backup-count="0",BBC Drama – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fa5ab5062e0007dcf97d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="BBC.HD.dk" tvg-name="BBC Food" tvg-logo="https://i.imgur.com/N3xiz4m.png" group-title="USA" stream-rank="1" backup-count="0",BBC Food
+#EXTINF:-1 tvg-id="1352" tvg-name="BBC Food" tvg-logo="https://i.imgur.com/N3xiz4m.png" group-title="USA" stream-rank="1" backup-count="0",BBC Food
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="2745" tvg-name="BBC Home" tvg-logo="https://i.imgur.com/Ii8DX1x.png" group-title="USA" stream-rank="1" backup-count="0",BBC Home
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="9180" tvg-name="BBC Radio 1" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd1-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 1
-https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000
+#EXTINF:-1 tvg-id="9180" tvg-name="BBC Radio 1Xtra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd1x-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 1Xtra
+https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000
 #EXTINF:-1 tvg-id="BBC.Radio.2.be" tvg-name="BBC Radio 2" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd2-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 2
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000
 #EXTINF:-1 tvg-id="BBC.Radio.3.be" tvg-name="BBC Radio 3" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd3-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 3
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
-#EXTINF:-1 tvg-id="BBC.Radio.4.Extra.be" tvg-name="BBC Radio 4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 4
+#EXTINF:-1 tvg-id="1352" tvg-name="BBC Radio 4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 4
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000
+#EXTINF:-1 tvg-id="BBC.Radio.4.Extra.be" tvg-name="BBC Radio 4 Extra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4x-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 4 Extra
+https://lsn.lv/bbcradio.m3u8?station=bbc_radio_four_extra&bitrate=320000
 #EXTINF:-1 tvg-id="8389" tvg-name="BBC Radio 5 Live" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd5l-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 5 Live
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live&bitrate=320000
 #EXTINF:-1 tvg-id="2269" tvg-name="BBC Radio 5 Sports Extra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd5s-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 5 Sports Extra
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000
+#EXTINF:-1 tvg-id="2351" tvg-name="BBC Radio 6 Music" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd6-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 6 Music
+https://lsn.lv/bbcradio.m3u8?station=bbc_6music&bitrate=320000
 #EXTINF:-1 tvg-id="8389" tvg-name="BBC World Service" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcws-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC World Service
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_world_service.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="BeJoy.Kids" tvg-logo="https://i.imgur.com/zuR9Go5.png" group-title="Italy" stream-rank="1" backup-count="0",BeJoy.Kids
@@ -1979,7 +1987,7 @@ https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ecabe96/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=80&deviceId=58af4c093a41ca9d4ecabe96&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="8017" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" group-title="Serbia" stream-rank="1" backup-count="0",Blic TV
 https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Bloomberg.cy" tvg-name="Bloomberg" tvg-logo="https://i.imgur.com/VnCcH73.png" group-title="USA" stream-rank="1" backup-count="0",Bloomberg
+#EXTINF:-1 tvg-id="220" tvg-name="Bloomberg" tvg-logo="https://i.imgur.com/VnCcH73.png" group-title="USA" stream-rank="1" backup-count="0",Bloomberg
 https://bloomberg.com/media-manifest/streams/us.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Bloomberg Television (US)" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Business" stream-rank="1" backup-count="0",Bloomberg Television (US)
 https://bloomberg.com/media-manifest/streams/us.m3u8
@@ -2073,8 +2081,6 @@ https://ovp-live.akamaized.net/ac115_live/canale3.smil/playlist.m3u8
 https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Case Pazzesche – Pluto TV" tvg-logo="https://i.imgur.com/v8IDWwX.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Case Pazzesche – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626bb07a58b8dd0007e9f36e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="8017" tvg-name="Castrovillari Tv" tvg-logo="https://i.imgur.com/V0kjYNG.png" group-title="Italy" stream-rank="1" backup-count="0",Castrovillari Tv
-http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Catfish – Pluto TV" tvg-logo="https://i.imgur.com/KajHKoP.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Catfish – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9ed2c75660007322bb7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="8017" tvg-name="CBS News – Pluto TV" tvg-logo="https://i.imgur.com/ApsK6Eq.png" group-title="VOD Italy" stream-rank="1" backup-count="0",CBS News – Pluto TV
@@ -2205,6 +2211,8 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa777b
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Crónica TV" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" group-title="Argentina" stream-rank="1" backup-count="0",Crónica TV Y
 https://www.youtube.com/c/cronicatv/live
+#EXTINF:-1 tvg-id="CS.Film.cz" tvg-name="CS Film" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/cs-film-sk.png" group-title="Czech Republic" stream-rank="1" backup-count="0",CS Film
+https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film
 #EXTINF:-1 tvg-id="8017" tvg-name="CTV News Channel (中視新聞台)" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/6/67/CTV_News_logo.png" group-title="Taiwan" stream-rank="1" backup-count="0",CTV News Channel (中視新聞台) Y
 https://www.youtube.com/watch?v=TCnaIE_SAtM
 #EXTINF:-1 tvg-id="8017" tvg-name="CTV News" tvg-logo="https://i.imgur.com/T3oBeiX.png" group-title="Canada" stream-rank="1" backup-count="0",CTV News Y
@@ -2263,8 +2271,6 @@ https://www.youtube.com/c/DikhTvGipsyTv/live
 https://www.youtube.com/@diontileorash/live
 #EXTINF:-1 tvg-id="Disco.Polo.Music.cz" tvg-name="Disco Polo Music (1080p)" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="Poland" stream-rank="1" backup-count="0",Disco Polo Music (1080p)
 http://185.227.34.179:8080/disco-polo-music/index.m3u8
-#EXTINF:-1 tvg-id="325" tvg-name="Discovery Channel" tvg-logo="https://i.imgur.com/5IxIFJ0.png" group-title="Italy" stream-rank="1" backup-count="0",Discovery Channel
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="150" tvg-name="Disney Channel (Poland) HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Poland" stream-rank="1" backup-count="0",Disney Channel (Poland) HD (1080p)
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 #EXTINF:-1 tvg-id="150" tvg-name="Disney XD (Poland) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Poland" stream-rank="1" backup-count="0",Disney XD (Poland) (576p) S
@@ -2287,7 +2293,7 @@ https://drybar-drybarcomedy-1-us.samsung.wurl.tv/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Dublin's Q102" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/Dublins_Q102_Logo.png" group-title="Ireland" stream-rank="1" backup-count="0",Dublin's Q102
 https://onic.dublin.live.stream.broadcasting.news/stream-q102
-#EXTINF:-1 tvg-id="ducktv.ch" tvg-name="duckTV" tvg-logo="https://i.imgur.com/BKoAJZV.jpeg" group-title="VOD Italy" stream-rank="1" backup-count="0",duckTV
+#EXTINF:-1 tvg-id="2254" tvg-name="duckTV" tvg-logo="https://i.imgur.com/BKoAJZV.jpeg" group-title="VOD Italy" stream-rank="1" backup-count="0",duckTV
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Due Fantagenitori – Pluto TV" tvg-logo="https://i.imgur.com/HOvLgGK.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Due Fantagenitori – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62b57a6752a0060008bc65cd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
@@ -2505,8 +2511,6 @@ https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
 https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
 #EXTINF:-1 tvg-id="Globovision.ve" tvg-name="Globovisión" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Globovisi%C3%B3n_logo_2013.png" group-title="Venezuela" stream-rank="1" backup-count="0",Globovisión
 http://181.78.8.199:8000/play/a09k/index.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="Globus Television" tvg-logo="https://i.imgur.com/yUTYqCv.png" group-title="Italy" stream-rank="1" backup-count="0",Globus Television
-https://cdn.cubws.com/live/globus.m3u8
 #EXTINF:-1 tvg-id="GloryKickboxing.us" tvg-name="Glory Kickboxing Poland (720p)" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Poland" stream-rank="1" backup-count="0",Glory Kickboxing Poland (720p)
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="gnomitv.gr" tvg-name="Gnomi" tvg-logo="https://i.imgur.com/mHCk05E.png" group-title="Greece" stream-rank="1" backup-count="0",Gnomi
@@ -2541,8 +2545,6 @@ http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:-1 tvg-id="3113" tvg-name="Heartland" tvg-logo="https://i.imgur.com/a67bbag.png" group-title="USA" stream-rank="1" backup-count="0",Heartland
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
-#EXTINF:-1 tvg-id="8336" tvg-name="Hero" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Hero_color_RGB.png" group-title="Finland" stream-rank="1" backup-count="0",Hero
-https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="2377" tvg-name="HGTV – Home & Garden Tv" tvg-logo="https://i.imgur.com/emLNC0U.png" group-title="Italy" stream-rank="1" backup-count="0",HGTV – Home & Garden Tv
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="High TV" tvg-logo="https://i.imgur.com/wHzCGry.png" group-title="Greece" stream-rank="1" backup-count="0",High TV
@@ -2707,7 +2709,7 @@ https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="KBS Korea" tvg-logo="https://kbsworldimage.kbs.co.kr/images/layout/logo/logo_korea_n.png" group-title="Korea" stream-rank="1" backup-count="0",KBS Korea Y
 https://www.youtube.com/c/kbsworldtv/live
-#EXTINF:-1 tvg-id="KBS.World.HD.be" tvg-name="KBS World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/500px-KBS_World_%282009%29.svg.png" group-title="Korea" stream-rank="1" backup-count="0",KBS World Y
+#EXTINF:-1 tvg-id="2259" tvg-name="KBS World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/500px-KBS_World_%282009%29.svg.png" group-title="Korea" stream-rank="1" backup-count="0",KBS World Y
 https://www.youtube.com/@kbsworldtv/live
 #EXTINF:-1 tvg-id="8017" tvg-name="Kecskemét TV" tvg-logo="https://kecskemetitv.hu/templates/kecskemetitv/img/ktv_logo.png" group-title="Hungary" stream-rank="1" backup-count="0",Kecskemét TV
 http://rtmp1.40e.hu:8000/live/ktv.m3u8
@@ -2779,8 +2781,6 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60a2837f8
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/653660b4295b840008a70ba3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="8017" tvg-name="LenTV24" tvg-logo="https://i.imgur.com/d02uxkB.png" group-title="General" stream-rank="1" backup-count="0",LenTV24
 https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
-#EXTINF:-1 tvg-id="8389" tvg-name="Lepanto" tvg-logo="https://i.imgur.com/h6Tqe0k.png" group-title="Greece" stream-rank="1" backup-count="0",Lepanto
-https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Libertas TV" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="Croatia" stream-rank="1" backup-count="0",Libertas TV
 https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Lietuvos Rytas TV" tvg-logo="https://i.imgur.com/5wpxVI0.png" group-title="Lithuania" stream-rank="1" backup-count="0",Lietuvos Rytas TV
@@ -3011,6 +3011,16 @@ https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Noursat English" tvg-logo="http://epg.one/img2/8389.png" group-title="Lebanon" stream-rank="1" backup-count="0",Noursat English
 https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Nova.Action.cz" tvg-name="Nova Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Action
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction
+#EXTINF:-1 tvg-id="Nova.Cinema.cz" tvg-name="Nova Cinema" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Cinema
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
+#EXTINF:-1 tvg-id="Nova.Fun.cz" tvg-name="Nova Fun" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Fun
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="Nova Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Gold
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
+#EXTINF:-1 tvg-id="Nova.Lady.cz" tvg-name="Nova Lady" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Lady
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady
 #EXTINF:-1 tvg-id="NOVE.ch" tvg-name="Nove" tvg-logo="https://i.imgur.com/Hp723RU.png" group-title="Italy" stream-rank="1" backup-count="0",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Now 70's" group-title="Music (EN)" stream-rank="1" backup-count="0",Now 70's
@@ -3061,6 +3071,8 @@ https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8
 http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 #EXTINF:-1 tvg-id="OmropFryslanTV.nl" tvg-name="Omrop Fryslân" tvg-logo="https://i.imgur.com/0VKJLAK.png" group-title="Netherlands" stream-rank="1" backup-count="0",Omrop Fryslân
 https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Onda Novara Tv" tvg-logo="https://i.imgur.com/Qoh9CFy.png" group-title="Italy" stream-rank="1" backup-count="0",Onda Novara Tv
+https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Onda Tv Sicilia" tvg-logo="https://i.imgur.com/0c5Y6lr.png" group-title="Italy" stream-rank="1" backup-count="0",Onda Tv Sicilia
 https://5926fc9c7c5b2.streamlock.net/9040/9040/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Onda Web Radio" tvg-logo="https://i.imgur.com/3hTvrC8.jpg" group-title="Italy" stream-rank="1" backup-count="0",Onda Web Radio
@@ -3181,7 +3193,7 @@ https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
 #EXTINF:-1 tvg-id="7755" tvg-name="Primocanale" tvg-logo="https://i.imgur.com/xWF1A1U.png" group-title="Italy" stream-rank="1" backup-count="0",Primocanale
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="Pro Business (720p)" tvg-logo="https://i.imgur.com/1u8KvTD.png" group-title="Business" stream-rank="1" backup-count="0",Pro Business (720p)
+#EXTINF:-1 tvg-id="300063" tvg-name="Pro Business (720p)" tvg-logo="https://i.imgur.com/1u8KvTD.png" group-title="Business" stream-rank="1" backup-count="0",Pro Business (720p)
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" group-title="Romania" stream-rank="1" backup-count="0",Pro TV
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
@@ -3387,6 +3399,8 @@ https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-id="2295" tvg-name="RT Documentary Russian (1080p)" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Documentary" stream-rank="1" backup-count="0",RT Documentary Russian (1080p)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="RT Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News (ES)" stream-rank="1" backup-count="0",RT Español G
+https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="RTC Telecalabria" tvg-logo="https://i.imgur.com/tTYLcuh.jpg" group-title="Italy" stream-rank="1" backup-count="0",RTC Telecalabria
 https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="RTE News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/78/Updated_RT%C3%89_News_and_Current_Affairs_Logo.png" group-title="Ireland" stream-rank="1" backup-count="0",RTE News
@@ -3553,6 +3567,8 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608030eff
 https://stream9.xdevel.com/video0s976916-1685/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="6536" tvg-name="Sportitalia Plus" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy" stream-rank="1" backup-count="0",Sportitalia Plus
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="2269" tvg-name="Sportitalia SOLOCALCIO" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy" stream-rank="1" backup-count="0",Sportitalia SOLOCALCIO G
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="SportOutdoor.tv" tvg-logo="https://i.imgur.com/fwOuEBl.png" group-title="VOD Italy" stream-rank="1" backup-count="0",SportOutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Squadra Speciale Cobra 11 – Pluto TV" tvg-logo="https://i.imgur.com/HtDoAF2.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Squadra Speciale Cobra 11 – Pluto TV
@@ -3699,6 +3715,8 @@ https://64b16f23efbee.streamlock.net/teleliguriasud/teleliguriasud/playlist.m3u8
 https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Tele Mia" tvg-logo="https://i.imgur.com/SdXpCwL.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Mia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
+#EXTINF:-1 tvg-id="2347" tvg-name="Tele Mia Extra" tvg-logo="https://i.imgur.com/upzBG32.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Mia Extra
+https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Tele Mistretta" tvg-logo="https://i.imgur.com/OJ3zUS0.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Mistretta
 https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Tele Nord Genova" tvg-logo="https://i.imgur.com/I6yegEK.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Nord Genova
@@ -3817,16 +3835,22 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c9627573574
 https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="TJC" tvg-logo="https://i.imgur.com/fk5rEje.png" group-title="UK" stream-rank="1" backup-count="0",TJC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
+#EXTINF:-1 tvg-id="8162" tvg-name="TLC (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Lifestyle" stream-rank="1" backup-count="0",TLC (1080p)
+http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 tvg-id="8162" tvg-name="TLC Finland" tvg-logo="https://i.imgur.com/0d5hP3A.png" group-title="Finland" stream-rank="1" backup-count="0",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="8389" tvg-name="TLT Molise" tvg-logo="https://i.imgur.com/wgwD7gh.png" group-title="Italy" stream-rank="1" backup-count="0",TLT Molise
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="TN Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",TN Live
+https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="TN Todo Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/250px-TN_todo_noticias_logo.svg.png" group-title="Argentina" stream-rank="1" backup-count="0",TN Todo Noticias Y
 https://www.youtube.com/c/todonoticias/live
 #EXTINF:-1 tvg-id="8389" tvg-name="TNA Wrestling Channel (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="Poland" stream-rank="1" backup-count="0",TNA Wrestling Channel (720p)
 https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="Today FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Today_FM_Logo_2017.jpg" group-title="Ireland" stream-rank="1" backup-count="0",Today FM
+#EXTINF:-1 tvg-id="100036" tvg-name="Today FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Today_FM_Logo_2017.jpg" group-title="Ireland" stream-rank="1" backup-count="0",Today FM
 https://live-bauerie.sharp-stream.com/TDAAC
+#EXTINF:-1 tvg-id="100036" tvg-name="Russia Today" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News" stream-rank="1" backup-count="0",Russia Today G
+https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #EXTINF:-1 tvg-id="5118" tvg-name="TOP Barca (1080p)" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" group-title="Poland" stream-rank="1" backup-count="0",TOP Barca (1080p)
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Top Gear – Pluto TV" tvg-logo="https://i.imgur.com/ZZo7DXQ.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Top Gear – Pluto TV
@@ -3877,8 +3901,6 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="2951" tvg-name="TRT Türk" tvg-logo="https://i.imgur.com/OSTOQNw.png" group-title="Turkey" stream-rank="1" backup-count="0",TRT Türk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="3896" tvg-name="TRT Çocuk" tvg-logo="https://i.imgur.com/QLFmD6d.png" group-title="Turkey" stream-rank="1" backup-count="0",TRT Çocuk
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="True Crime" tvg-logo="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/master/TV/True-Crime-UK.png" group-title="UK" stream-rank="1" backup-count="0",True Crime S
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TSD Tv Arezzo(Tele San Domenico)" tvg-logo="https://i.imgur.com/WQ8eQXc.png" group-title="Italy" stream-rank="1" backup-count="0",TSD Tv Arezzo(Tele San Domenico)
@@ -3925,6 +3947,8 @@ https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Câmara" tvg-logo="https://i.imgur.com/UpV2PRk.png" group-title="Brazil" stream-rank="1" backup-count="0",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="TV Eger" tvg-logo="https://i.imgur.com/GUVW073.png" group-title="Hungary" stream-rank="1" backup-count="0",TV Eger
+http://stream.tveger.hu:8010/live.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Jadran" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/9/9a/Tv_jadran_logo.png" group-title="Croatia" stream-rank="1" backup-count="0",TV Jadran
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Kujawy (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/dGP7cIW.png" group-title="Poland" stream-rank="1" backup-count="0",TV Kujawy (576p) [Not 24/7] S
@@ -3939,6 +3963,8 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="Nova.TV.cz" tvg-name="TV Nova" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/c/c8/TVnova-logo.png" group-title="Croatia" stream-rank="1" backup-count="0",TV Nova
 https://stream.agatin.hr:3727/live/tvnovalive.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="TV Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",TV Nova S
+https://sktv.mxnticek.eu/new/stream.php?ch=Nova
 #EXTINF:-1 tvg-id="8017" tvg-name="Tv Prato" tvg-logo="https://i.imgur.com/zDeVpZd.png" group-title="Italy" stream-rank="1" backup-count="0",Tv Prato
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/mono.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Tv Qui Modena" tvg-logo="https://i.imgur.com/4bOYlfg.png" group-title="Italy" stream-rank="1" backup-count="0",Tv Qui Modena
@@ -4145,8 +4171,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b2
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Wazobia Max TV Nigeria" tvg-logo="https://i.imgur.com/sEnLR0B.jpeg" group-title="Nigeria" stream-rank="1" backup-count="0",Wazobia Max TV Nigeria
 https://wazobia.live:8333/channel/wmax.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Wazobia Max TV Port Harcourt" tvg-logo="https://i.imgur.com/sEnLR0B.jpeg" group-title="Nigeria" stream-rank="1" backup-count="0",Wazobia Max TV Port Harcourt
-https://wazobia.live:8333/channel/wmaxph.m3u8
 #EXTINF:-1 tvg-id="WDR.de" tvg-name="WDR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wdr_fernsehen_logo_2016.svg/500px-Wdr_fernsehen_logo_2016.svg.png" group-title="Germany" stream-rank="1" backup-count="0",WDR G
 https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="wedotv Auta (480p)" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg" group-title="Poland" stream-rank="1" backup-count="0",wedotv Auta (480p) S
@@ -4299,8 +4323,6 @@ https://shls-live-ak.akamaized.net/out/v1/dfbdea4c1bf149629764e58c6ff314c8/index
 https://playlist.fasttvcdn.com/pl/ykvm3f2fhokwxqsurp9xcg/alghad-plus/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-Iraqiya" tvg-logo="https://i.imgur.com/imdV6kL.png" group-title="Iraq" stream-rank="1" backup-count="0",Al-Iraqiya
 https://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="Al Ittihad" tvg-logo="https://vimg.ipko.tv/logo/color/thd.png" group-title="Lebanon" stream-rank="1" backup-count="0",Al Ittihad
-http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 tvg-id="2131" tvg-name="Al Jazeera Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e6/Al_Jazeera_Doc.png" group-title="Documentaries (AR)" stream-rank="1" backup-count="0",Al Jazeera Documentary G
 https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-id="3988" tvg-name="Al Qahera News" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/b/b0/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9.png" group-title="Egypt" stream-rank="1" backup-count="0",Al Qahera News
@@ -4377,27 +4399,21 @@ http://77.68.40.210:8888/hls/basilicata1.m3u8
 https://vo-live.cdb.cdn.orange.com/Content/Channel/Baynounah/HLS/index.m3u8
 #EXTINF:-1 tvg-id="6594" tvg-name="BBC Alba" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/BBC_Alba_2021.svg/500px-BBC_Alba_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Alba G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/iptv_hd_abr_v1.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="BBC Asian Network" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcasiannet-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Asian Network
-https://lsn.lv/bbcradio.m3u8?station=bbc_asian_network&bitrate=320000
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="BBC Doctor Who" tvg-logo="https://i.imgur.com/J2B9FjO.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",BBC Doctor Who
+#EXTINF:-1 tvg-id="1352" tvg-name="BBC Doctor Who" tvg-logo="https://i.imgur.com/J2B9FjO.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",BBC Doctor Who
 https://bbceu-doctorwho-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BBC.Four.HD.be" tvg-name="BBC Four" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/500px-BBC_Four_logo_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Four G
+#EXTINF:-1 tvg-id="1352" tvg-name="BBC Four" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/500px-BBC_Four_logo_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Four G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 tvg-id="8090" tvg-name="BBC One" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/500px-BBC_One_logo_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC One G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="BBC Parliament S" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/BBC_Parliament_2022.svg/500px-BBC_Parliament_2022.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Parliament S G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="9180" tvg-name="BBC Radio 1Xtra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd1x-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 1Xtra
-https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000
-#EXTINF:-1 tvg-id="BBC.Radio.4.Extra.be" tvg-name="BBC Radio 4 Extra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4x-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 4 Extra
-https://lsn.lv/bbcradio.m3u8?station=bbc_radio_four_extra&bitrate=320000
-#EXTINF:-1 tvg-id="2351" tvg-name="BBC Radio 6 Music" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd6-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 6 Music
-https://lsn.lv/bbcradio.m3u8?station=bbc_6music&bitrate=320000
+#EXTINF:-1 tvg-id="9180" tvg-name="BBC Radio 1" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd1-epg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Radio 1
+https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000
 #EXTINF:-1 tvg-id="6598" tvg-name="BBC Scotland S" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/BBC_Scotland_2021_%28channel%29.svg/500px-BBC_Scotland_2021_%28channel%29.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Scotland S G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="BBC Three" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/500px-BBC_Three_2022.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Three G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.m3u8
-#EXTINF:-1 tvg-id="T.HD.al" tvg-name="BBC Two" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Two G
+#EXTINF:-1 tvg-id="1352" tvg-name="BBC Two" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/500px-BBC_Two_logo_2021.svg.png" group-title="UK" stream-rank="1" backup-count="0",BBC Two G
 https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Be Mad" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Be_Mad_TV.svg/500px-Be_Mad_TV.svg.png" group-title="Spain" stream-rank="1" backup-count="0",Be Mad G
 https://directos.bemad.es/orilinear02/live/linear02/main/main.isml/main-audio_spa=128000-video=1500000.m3u8
@@ -4463,7 +4479,9 @@ https://samson.streamerr.co:8081/carinatv/index.m3u8
 https://shls-cartoon-net-prod-dub.shahid.net/out/v1/dc4aa87372374325a66be458f29eab0f/index.m3u8
 #EXTINF:-1 tvg-id="7780" tvg-name="Cartoonito" tvg-logo="https://i.imgur.com/oK2DcDJ.png" group-title="Italy" stream-rank="1" backup-count="0",Cartoonito G
 https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8
-#EXTINF:-1 tvg-id="CBBC.HD.be" tvg-name="CBBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/CBBC_%282023%29.svg/500px-CBBC_%282023%29.svg.png" group-title="UK" stream-rank="1" backup-count="0",CBBC G
+#EXTINF:-1 tvg-id="8017" tvg-name="Castrovillari Tv" tvg-logo="https://i.imgur.com/V0kjYNG.png" group-title="Italy" stream-rank="1" backup-count="0",Castrovillari Tv
+http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="1352" tvg-name="CBBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/CBBC_%282023%29.svg/500px-CBBC_%282023%29.svg.png" group-title="UK" stream-rank="1" backup-count="0",CBBC G
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="2158" tvg-name="CBC Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/az/0/04/CBC_Sport_TV_loqo.png" group-title="Azerbaijan" stream-rank="1" backup-count="0",CBC Sport G
 https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
@@ -4501,7 +4519,7 @@ https://tv.city.bg/play/tshls/citytv/index.m3u8
 https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Classico – Rakuten TV" tvg-logo="https://i.imgur.com/ytN6jfl.jpeg" group-title="VOD Italy" stream-rank="1" backup-count="0",Classico – Rakuten TV
 https://rakuten-classico-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/D1IuAqu.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",Clubbing TV
+#EXTINF:-1 tvg-id="2280" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/D1IuAqu.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",Clubbing TV
 https://clubbingtv-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.al" tvg-name="CNA" tvg-logo="https://i.imgur.com/X3ukD5t.png" group-title="Albania" stream-rank="1" backup-count="0",CNA
 https://live1.mediadesk.al/cnatvlive.m3u8
@@ -4513,7 +4531,7 @@ http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
 https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
 #EXTINF:-1 tvg-id="8017" tvg-name="Commedia – Rakuten TV" tvg-logo="https://i.imgur.com/EKKXdIU.jpg" group-title="VOD Italy" stream-rank="1" backup-count="0",Commedia – Rakuten TV
 https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8
-#EXTINF:-1 tvg-id="Prima.Cool.cz" tvg-name="Cool" tvg-logo="https://media.port.hu/images/001/591/100x100/760.jpg" group-title="Hungary" stream-rank="1" backup-count="0",Cool
+#EXTINF:-1 tvg-id="Cool.TV.cz" tvg-name="Cool" tvg-logo="https://media.port.hu/images/001/591/100x100/760.jpg" group-title="Hungary" stream-rank="1" backup-count="0",Cool
 http://141.94.193.53:80/Cool_HD/index.m3u8
 #EXTINF:-1 tvg-id="Cool.TV.cz" tvg-name="Cool TV" tvg-logo="https://i.imgur.com/2tFrjUz.png" group-title="North Macedonia" stream-rank="1" backup-count="0",Cool TV
 https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
@@ -4523,8 +4541,6 @@ https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1
 https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8
 #EXTINF:-1 tvg-id="7192" tvg-name="Crime + Investigation Polsat (576i)" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="Poland" stream-rank="1" backup-count="0",Crime + Investigation Polsat (576i) S
 http://92.114.85.87:8015/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="CS.Film.cz" tvg-name="CS Film" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/cs-film-sk.png" group-title="Czech Republic" stream-rank="1" backup-count="0",CS Film
-https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film
 #EXTINF:-1 tvg-id="CS.History.cz" tvg-name="CS History" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-history-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",CS History
 https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History
 #EXTINF:-1 tvg-id="CS.Mystery.cz" tvg-name="CS Mystery" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-mystery-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",CS Mystery
@@ -4715,6 +4731,8 @@ https://sktv-forwarders.7m.pl/get.php?x=gayelle
 http://31.146.5.178:8087/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Giovanni Paolo Tv" tvg-logo="https://i.imgur.com/GH5eJE6.png" group-title="Italy" stream-rank="1" backup-count="0",Giovanni Paolo Tv
 https://media2021.rtvweb.com/giovannipaolotv/web/chunklist_w663456797.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="Globus Television" tvg-logo="https://i.imgur.com/yUTYqCv.png" group-title="Italy" stream-rank="1" backup-count="0",Globus Television
+https://cdn.cubws.com/live/globus.m3u8
 #EXTINF:-1 tvg-id="9180" tvg-name="Grande Fratello Vip Regia 1 S" tvg-logo="https://i.imgur.com/PBTdU4G.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Grande Fratello Vip Regia 1 S G
 https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b7)/manifest.mpd
 #EXTINF:-1 tvg-id="8389" tvg-name="Grande Fratello Vip Regia 2 S" tvg-logo="https://i.imgur.com/FKfwbHD.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Grande Fratello Vip Regia 2 S G
@@ -4729,6 +4747,8 @@ https://gstv-tnz-gsmediastreaming.preview-jpea.channel.media.azure.net/dfd06b62-
 http://95.46.208.8:26259/nashe
 #EXTINF:-1 tvg-id="8017" tvg-name="Hegyvidék TV (Buda TV)" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" group-title="Hungary" stream-rank="1" backup-count="0",Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
+#EXTINF:-1 tvg-id="8336" tvg-name="Hero" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Hero_color_RGB.png" group-title="Finland" stream-rank="1" backup-count="0",Hero
+https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="8103" tvg-name="Hipodromo de las Americas" tvg-logo="https://i.imgur.com/wc8MlGw.png" group-title="Mexico" stream-rank="1" backup-count="0",Hipodromo de las Americas
 http://wms30.tecnoxia.com/soelvi/abr_soelvi/playlist.m3u8
 #EXTINF:-1 tvg-id="2351" tvg-name="History (Poland) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Poland" stream-rank="1" backup-count="0",History (Poland) (576i) S
@@ -4849,6 +4869,8 @@ https://viamotionhsi.netplus.ch/live/eds/la7d/browser-HLS8/la7d.m3u8
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 tvg-id="LCI.be" tvg-name="LCI" tvg-logo="https://www.programme-tv.com/imgs/site/chaines/155.png" group-title="France" stream-rank="1" backup-count="0",LCI
 http://145.239.5.177/368/index.m3u8
+#EXTINF:-1 tvg-id="8389" tvg-name="Lepanto" tvg-logo="https://i.imgur.com/h6Tqe0k.png" group-title="Greece" stream-rank="1" backup-count="0",Lepanto
+https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="2351" tvg-name="like Gecko) Chrome/144.0.0.0 Safari/537.36' group-title='Culture',Russia-K (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Culture" stream-rank="1" backup-count="0",like Gecko) Chrome/144.0.0.0 Safari/537.36' group-title='Culture',Russia-K (576p)
 https://streaming.televizor-24-tochka.ru/live/9.m3u8
 #EXTINF:-1 tvg-id="2351" tvg-name="like Gecko) Chrome/144.0.0.0 Safari/537.36' group-title='General',Channel 5 (Russia) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="General" stream-rank="1" backup-count="0",like Gecko) Chrome/144.0.0.0 Safari/537.36' group-title='General',Channel 5 (Russia) (576p)
@@ -4857,7 +4879,7 @@ https://streaming.televizor-24-tochka.ru/live/8.m3u8
 https://streaming.televizor-24-tochka.ru/live/17.m3u8
 #EXTINF:-1 tvg-id="LN24.be" tvg-name="LN24" tvg-logo="https://i.imgur.com/hePpxnn.png" group-title="Belgium" stream-rank="1" backup-count="0",LN24
 https://live.cdn.ln24.be/out/v1/b191621c8b9a436cad37bb36a82d2e1c/index.m3u8
-#EXTINF:-1 tvg-id="3370" tvg-name="LNK" tvg-logo="https://i.imgur.com/arCZ56g.png" group-title="Lithuania" stream-rank="1" backup-count="0",LNK
+#EXTINF:-1 tvg-id="503301" tvg-name="LNK" tvg-logo="https://i.imgur.com/arCZ56g.png" group-title="Lithuania" stream-rank="1" backup-count="0",LNK
 http://stream.mcquack.net/30/index.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Love in Venice" tvg-logo="https://i.imgur.com/lLBzzce.png" group-title="Italy" stream-rank="1" backup-count="0",Love in Venice
 https://59d7d6f47d7fc.streamlock.net/loveinvenice/loveinvenice.stream/playlist.m3u8
@@ -4987,16 +5009,6 @@ https://i.mjh.nz/.r/sbs-5nsw.m3u8
 https://dmiffthvll.cdn.mangomolo.com/noordubaitv/smil:noordubaitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Noovo" tvg-logo="https://i.imgur.com/BL9ziSJ.png" group-title="Canada" stream-rank="1" backup-count="0",Noovo
 https://pe-ak-lp04a-9c9media.akamaized.net/live/NOOVO/p/dash/00000001/f481c583dbd06b6c/manifest.mpd
-#EXTINF:-1 tvg-id="Nova.Action.cz" tvg-name="Nova Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Action
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction
-#EXTINF:-1 tvg-id="Nova.Cinema.cz" tvg-name="Nova Cinema" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Cinema
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
-#EXTINF:-1 tvg-id="Nova.Fun.cz" tvg-name="Nova Fun" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Fun
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun
-#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="Nova Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Gold
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
-#EXTINF:-1 tvg-id="Nova.Lady.cz" tvg-name="Nova Lady" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",Nova Lady
-https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady
 #EXTINF:-1 tvg-id="Nova.TV.cz" tvg-name="Nova TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/500px-Nova_TV_Croatia_logo.png" group-title="Croatia" stream-rank="1" backup-count="0",Nova TV
 http://176.61.157.250/NovaTV/index.m3u8
 #EXTINF:-1 tvg-id="7755" tvg-name="Novyi Kanal" tvg-logo="https://i.imgur.com/4JhqpPM.png" group-title="Ukraine" stream-rank="1" backup-count="0",Novyi Kanal
@@ -5033,8 +5045,6 @@ https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8
 https://streaming.softwarecreation.it/Odeon/Odeon/manifest.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Ofanto Tv" tvg-logo="https://i.imgur.com/UCgATWn.png" group-title="Italy" stream-rank="1" backup-count="0",Ofanto Tv
 https://videostream.isgm.it:3276/live/tvofantolive.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="Onda Novara Tv" tvg-logo="https://i.imgur.com/Qoh9CFy.png" group-title="Italy" stream-rank="1" backup-count="0",Onda Novara Tv
-https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8
 #EXTINF:-1 tvg-id="8090" tvg-name="ONE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/500px-One_2022.svg.png" group-title="Germany" stream-rank="1" backup-count="0",ONE G
 https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1 tvg-id="3988" tvg-name="Ora News" tvg-logo="https://i.imgur.com/ILZY5bJ.png" group-title="Albania" stream-rank="1" backup-count="0",Ora News
@@ -5253,7 +5263,7 @@ https://ztnr.rtve.es/ztnr/1694255.m3u8
 http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 #EXTINF:-1 tvg-id="8017" tvg-name="Ryongnamsan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/RyongnamsanTV_DPRK.png/500px-RyongnamsanTV_DPRK.png" group-title="North Korea" stream-rank="1" backup-count="0",Ryongnamsan TV
 https://kctv.koryofront.org/stream/ryongnamsan/index.m3u8
-#EXTINF:-1 tvg-id="S4C.be" tvg-name="S4C" tvg-logo="https://i.imgur.com/vrcbnBv.png" group-title="UK" stream-rank="1" backup-count="0",S4C G
+#EXTINF:-1 tvg-id="S4C.HD.be" tvg-name="S4C" tvg-logo="https://i.imgur.com/vrcbnBv.png" group-title="UK" stream-rank="1" backup-count="0",S4C G
 https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
 #EXTINF:-1 tvg-id="SamaDubai.ae" tvg-name="Sama Dubai" tvg-logo="https://i.imgur.com/bF6I3N1.jpg" group-title="United Arab Emirates" stream-rank="1" backup-count="0",Sama Dubai
 https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8
@@ -5307,8 +5317,6 @@ http://141.94.193.53:80/Sport_1_HD/index.m3u8
 http://141.94.193.53:80/Sport_2_HD/index.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="Sportitalia LIVE24" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="VOD Italy" stream-rank="1" backup-count="0",Sportitalia LIVE24
 https://di-g7ij0rwh.vo.lswcdn.net/sportitalia/silive24.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="2269" tvg-name="Sportitalia SOLOCALCIO" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Italy" stream-rank="1" backup-count="0",Sportitalia SOLOCALCIO G
-https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="Sportska televizija" tvg-logo="https://i.imgur.com/xdxjcVh.png" group-title="Croatia" stream-rank="1" backup-count="0",Sportska televizija G
 https://stream.agatin.hr:3087/live/sptvlive.m3u8
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" tvg-logo="https://i.imgur.com/urF0kYA.png" group-title="Spain" stream-rank="1" backup-count="0",Squirrel
@@ -5395,8 +5403,6 @@ https://rst2.saiuzwebnetwork.it:8081/laccoamenotv/tracks-v1a1/mono.m3u8
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="Tele Liberta' HD" tvg-logo="https://i.imgur.com/XzAB5k7.jpg" group-title="Italy" stream-rank="1" backup-count="0",Tele Liberta' HD
 https://streaming.liberta.it/hls/liberta.m3u8
-#EXTINF:-1 tvg-id="2347" tvg-name="Tele Mia Extra" tvg-logo="https://i.imgur.com/upzBG32.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Mia Extra
-https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Tele Molise" tvg-logo="https://i.imgur.com/u5VD0x9.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Molise
 http://185.202.128.1:1935/Telemolise4K/Telemolise4K/playlist.m3u8
 #EXTINF:-1 tvg-id="8389" tvg-name="Tele Nostra" tvg-logo="https://i.imgur.com/FACahKZ.png" group-title="Italy" stream-rank="1" backup-count="0",Tele Nostra
@@ -5515,8 +5521,6 @@ https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 http://1.245.74.5:1935/live/tv/.m3u8
 #EXTINF:-1 tvg-id="TMC.be" tvg-name="TMC" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a8/TMC_logo_2016.svg/500px-TMC_logo_2016.svg.png" group-title="France" stream-rank="1" backup-count="0",TMC
 http://151.80.18.177:86/TMC/index.m3u8
-#EXTINF:-1 tvg-id="8389" tvg-name="TN Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",TN Live
-https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live
 #EXTINF:-1 tvg-id="2343" tvg-name="TNT4 (576p)" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="Entertainment" stream-rank="1" backup-count="0",TNT4 (576p)
 http://176.118.197.101/TNT4/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Together TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Together_TV_logo.svg/500px-Together_TV_logo.svg.png" group-title="UK" stream-rank="1" backup-count="0",Together TV S
@@ -5545,6 +5549,8 @@ https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="2269" tvg-name="TRT Spor" tvg-logo="https://i.imgur.com/N2wGZyf.png" group-title="Turkey" stream-rank="1" backup-count="0",TRT Spor G
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="3896" tvg-name="TRT Çocuk" tvg-logo="https://i.imgur.com/QLFmD6d.png" group-title="Turkey" stream-rank="1" backup-count="0",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="T.HD.al" tvg-name="TTT" tvg-logo="https://i.imgur.com/rxf4x8J.jpg" group-title="Trinidad" stream-rank="1" backup-count="0",TTT
 https://sktv-forwarders.7m.pl/get.php?x=TTT
 #EXTINF:-1 tvg-id="8017" tvg-name="Turkmeneli TV" tvg-logo="https://i.imgur.com/iUhhg4B.png" group-title="Iraq" stream-rank="1" backup-count="0",Turkmeneli TV
@@ -5559,12 +5565,8 @@ http://176.118.197.101/TB3/index.m3u8
 https://tv.radiosaiuz.com:3836/live/campiflegreilive.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Chile" tvg-logo="https://i.imgur.com/yCL888l.png" group-title="Chile" stream-rank="1" backup-count="0",TV Chile G
 https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="TV Eger" tvg-logo="https://i.imgur.com/GUVW073.png" group-title="Hungary" stream-rank="1" backup-count="0",TV Eger
-http://stream.tveger.hu:8010/live.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Jūrmala" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="Latvia" stream-rank="1" backup-count="0",TV Jūrmala
 https://air.star.lv/TV_Jurmala_multistream/index.m3u8
-#EXTINF:-1 tvg-id="8017" tvg-name="TV Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png" group-title="Czech Republic" stream-rank="1" backup-count="0",TV Nova S
-https://sktv.mxnticek.eu/new/stream.php?ch=Nova
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Okazje (576i)" tvg-logo="https://i.imgur.com/DbALkkV.png" group-title="Poland" stream-rank="1" backup-count="0",TV Okazje (576i) S
 http://92.114.85.87:8014/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="TV Paprika" tvg-logo="https://www.tvmustra.hu/logok/csatikon/tvpaprika.gif" group-title="Hungary" stream-rank="1" backup-count="0",TV Paprika G
@@ -5675,6 +5677,8 @@ https://edg01-prd-se-dcs.solidtango.com/edge/lo9yf4l5/playlist.m3u8
 http://145.239.5.177/331a/index.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Waffi TV" tvg-logo="https://i.imgur.com/ejlCb5g.png" group-title="Nigeria" stream-rank="1" backup-count="0",Waffi TV
 https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="8017" tvg-name="Wazobia Max TV Port Harcourt" tvg-logo="https://i.imgur.com/sEnLR0B.jpeg" group-title="Nigeria" stream-rank="1" backup-count="0",Wazobia Max TV Port Harcourt
+https://wazobia.live:8333/channel/wmaxph.m3u8
 #EXTINF:-1 tvg-id="8017" tvg-name="Webcom Tv" tvg-logo="https://i.imgur.com/KLwj2vj.png" group-title="Italy" stream-rank="1" backup-count="0",Webcom Tv
 https://www.webcomiptv.it/mistserver/passionelotto/index.m3u8
 #EXTINF:-1 tvg-id="4483" tvg-name="Welt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Welt_TV_Logo_2016.svg/500px-Welt_TV_Logo_2016.svg.png" group-title="Germany" stream-rank="1" backup-count="0",Welt
