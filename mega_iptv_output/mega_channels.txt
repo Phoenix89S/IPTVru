@@ -1,10 +1,10 @@
 Russia-24 (1080p) | EPG=2615 | streams=10 | alive=7
-  001. https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
-  002. https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-  003. https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
-  004. https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
-  005. https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-  006. https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+  001. https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+  002. https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
+  003. https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
+  004. https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+  005. https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+  006. https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
   007. http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
   008. http://176.118.197.101/Rossiya24/index.m3u8
   009. http://77.232.131.211/Rossiya24/index.m3u8
@@ -22,10 +22,10 @@ RBK-TV (576p) | EPG=8017 | streams=5 | alive=2
   004. https://uiptv.do.am/1ufc/701293058/playlist.m3u8
   005. http://92.50.128.180/utv/1358/index.m3u8
 360° (1080p) | EPG=2265 | streams=4 | alive=4
-  001. https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
-  002. https://streaming.thestream.cyou/live/7000.m3u8
-  003. https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-  004. https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+  001. https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+  002. https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+  003. https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+  004. https://streaming.thestream.cyou/live/7000.m3u8
 2x2 (576p) | EPG=323 | streams=4 | alive=3
   001. http://185.23.80.23:8080/2x2/index.m3u8
   002. http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
@@ -33,14 +33,9 @@ RBK-TV (576p) | EPG=8017 | streams=5 | alive=2
   004. http://176.118.197.101/2x2/index.m3u8
 Carousel (1080p) | EPG=Carousel.cz | streams=4 | alive=3
   001. http://185.37.150.46/Karusel/index.m3u8
-  002. https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
-  003. https://stream.russian-tv.com/stream?channel=karusel
+  002. https://stream.russian-tv.com/stream?channel=karusel
+  003. https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
   004. http://88.212.15.50/live/test_karusel/playlist.m3u8
-RT (720p) | EPG=2269 | streams=4 | alive=3
-  001. http://186.33.57.100:8000/play/a2sl/index.m3u8
-  002. http://212.5.144.156:8080/rt/index.m3u8
-  003. https://wisewatchoott.wiseplayout.com/RT/master.m3u8
-  004. http://31.148.48.15/RT_HD/index.m3u8
 TV Centr (576p) | EPG=8017 | streams=4 | alive=3
   001. https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
   002. https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
@@ -62,14 +57,10 @@ Shanson TV (576p) | EPG=Shanson.TV.cz | streams=4 | alive=2
   003. https://uiptv.do.am/1ufc/602079679/playlist.m3u8
   004. http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 BRIDGE (576p) | EPG=151 | streams=3 | alive=3
-  001. http://194.143.148.28:8080/RT_DOC/index.m3u8
-  002. http://58.147.140.106:8000/play/a0hw/index.m3u8
-  003. http://178.134.1.158:8081/BRIDGE/index.m3u8
-RT en Espanol (720p) | EPG=2269 | streams=3 | alive=3
-  001. https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
-  002. https://streaming.thestream.cyou/live/46.m3u8
-  003. https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
-RU.TV (1080p) | EPG=8017 | streams=3 | alive=3
+  001. http://178.134.1.158:8081/BRIDGE/index.m3u8
+  002. http://194.143.148.28:8080/RT_DOC/index.m3u8
+  003. http://58.147.140.106:8000/play/a0hw/index.m3u8
+TV+ | EPG=8017 | streams=3 | alive=3
   001. http://185.121.1.163:8083/RuTV/index.m3u8
   002. https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
   003. https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
@@ -77,10 +68,10 @@ Bollywood HD (1080p) | EPG=1395 | streams=3 | alive=2
   001. https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
   002. http://185.121.1.163:8083/Bollywood/index.m3u8
   003. http://176.118.197.101/Bollywood_HD/index.m3u8
-Channel 12 (576p) [Geo-blocked] | EPG=2670 | streams=3 | alive=2
-  001. https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
-  002. https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8
-  003. https://streaming.thestream.cyou/live/7004.m3u8
+Radost Moya (576p) | EPG=T.HD.al | streams=3 | alive=2
+  001. https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+  002. https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+  003. http://31.148.48.15/Radost_moya/index.m3u8
 Subbota! (1080p) | EPG=T.HD.al | streams=3 | alive=2
   001. http://217.114.191.150/Subbota/index.m3u8
   002. https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
@@ -90,7 +81,7 @@ Zvezda (1080p) | EPG=8389 | streams=3 | alive=2
   002. https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
   003. http://51.158.144.33:2021/zvezda/index.m3u8
 Россия-24 (1080p) | EPG=1683 | streams=3 | alive=1
-  001. https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+  001. https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8
   002. https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
   003. https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/720p.m3u8
 ЛДПР ТВ (1080p) | EPG=2465 | streams=3 | alive=0
@@ -98,20 +89,20 @@ Zvezda (1080p) | EPG=8389 | streams=3 | alive=2
   002. http://46.46.143.222:1935/live/mp4:ldpr.stream_720p/playlist.m3u8
   003. http://46.46.143.222:1935/live/mp4:ldpr.stream_480p/playlist.m3u8
 360 Новости | EPG=4458 | streams=2 | alive=2
-  001. https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-  002. https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+  001. https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+  002. https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 AIST TV (576p) | EPG=8017 | streams=2 | alive=2
   001. http://194.143.148.28:8080/Aist/index.m3u8
   002. http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 ART (576p) | EPG=7852 | streams=2 | alive=2
-  001. http://89.104.114.24:8080/art/index.m3u8
-  002. http://185.23.80.23:8080/ART/index.m3u8
+  001. http://185.23.80.23:8080/ART/index.m3u8
+  002. http://89.104.114.24:8080/art/index.m3u8
 Baby Time (576p) | EPG=9029 | streams=2 | alive=2
   001. http://178.134.1.158:8081/babytime/index.m3u8
   002. https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
-Enisey (576p) | EPG=8389 | streams=2 | alive=2
-  001. https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
-  002. http://tshift-1.telecoma.tv/enisei/index.m3u8
+Discovery Channel | EPG=325 | streams=2 | alive=2
+  001. https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+  002. http://217.113.17.129/Discovery/index.m3u8
 FON TV (1080p) | EPG=7635 | streams=2 | alive=2
   001. https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
   002. https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
@@ -119,17 +110,14 @@ Indiyskoye Kino (576p) | EPG=8389 | streams=2 | alive=2
   001. http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
   002. http://188.113.190.12/329/index.m3u8
 Kinomix (576p) | EPG=Kinomix.ru@SD | streams=2 | alive=2
-  001. http://185.121.1.163:8083/Kinomiks/index.m3u8
-  002. http://93.170.254.17/Kinomiks/index.m3u8
+  001. http://93.170.254.17/Kinomiks/index.m3u8
+  002. http://185.121.1.163:8083/Kinomiks/index.m3u8
 Kongress TV (1080p) | EPG=8017 | streams=2 | alive=2
   001. https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
   002. https://live-3.otcnet.ru/congresstv/index.m3u8
 Match! Ultra (576p) | EPG=T.HD.al | streams=2 | alive=2
   001. http://45.132.87.69:8080/match/index.m3u8
   002. http://tv.tuva.ru/machtv/index.m3u8
-Muzyka 1 [Not 24/7] | EPG=9180 | streams=2 | alive=2
-  001. https://kino-1.catcast.tv/content/37745/index.m3u8
-  002. https://kino-1.catcast.tv/content/37742/index.m3u8
 Nano HD (1080p) | EPG=2428 | streams=2 | alive=2
   001. http://185.23.80.23:8080/NANO_HD/index.m3u8
   002. http://s1.tv-nano.com/Nano_rec/index.m3u8
@@ -137,23 +125,23 @@ Oplot TV (1080p) [Geo-blocked] | EPG=8017 | streams=2 | alive=2
   001. http://31.131.141.195:8000/play/a006/index.m3u8
   002. http://31.131.139.253:9002/oplot_hd/index.m3u8
 Prodvizhenie (1080p) | EPG=8389 | streams=2 | alive=2
-  001. http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
-  002. https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
-Prosveshchenie (576p) | EPG=8389 | streams=2 | alive=2
-  001. http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-  002. https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
-RT Arabic (1080p) | EPG=2269 | streams=2 | alive=2
-  001. https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
-  002. https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
+  001. https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+  002. http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 RT Balkan (1080p) | EPG=2269 | streams=2 | alive=2
   001. https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8
   002. https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+RT Español G | EPG=2269 | streams=2 | alive=2
+  001. https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
+  002. https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
+RT العربية | EPG=2269 | streams=2 | alive=2
+  001. https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
+  002. https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
 Shopping Live (720p) | EPG=2301 | streams=2 | alive=2
   001. https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
   002. http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 Smotrim 100% Detskoe (1080p) | EPG=9180 | streams=2 | alive=2
-  001. https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
-  002. https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+  001. https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+  002. https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
 Smotrim 100% Fakty (1080p) | EPG=9180 | streams=2 | alive=2
   001. https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
   002. https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
@@ -167,8 +155,14 @@ Smotrim 100% Muzhskoe (1080p) | EPG=9180 | streams=2 | alive=2
   001. https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
   002. https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 Smotrim 100% Prazdnik (1080p) | EPG=9180 | streams=2 | alive=2
-  001. https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
-  002. https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+  001. https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+  002. https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+Russia Today G | EPG=100036 | streams=2 | alive=2
+  001. http://186.33.57.100:8000/play/a2sl/index.m3u8
+  002. https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+Univer TV (1080p) | EPG=5600 | streams=2 | alive=2
+  001. https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+  002. https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 Vmeste-RF (576p) [Geo-blocked] | EPG=8389 | streams=2 | alive=2
   001. https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
   002. https://streaming.thestream.cyou/live/7006.m3u8
@@ -179,38 +173,38 @@ Vmeste-RF (576p) [Geo-blocked] | EPG=8389 | streams=2 | alive=2
   001. http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
   002. https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 Красная линия (480p) | EPG=2476 | streams=2 | alive=2
-  001. http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
-  002. http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+  001. http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+  002. http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
 Кубань 24 O | EPG=2615 | streams=2 | alive=2
   001. http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
   002. https://ok.ru/video/4157442498242
+Мир | EPG=726 | streams=2 | alive=2
+  001. http://45.153.24.78/MIR/index.m3u8
+  002. http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 Мир Белагорья (720p) [Geo-blocked] | EPG=726 | streams=2 | alive=2
   001. http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
   002. http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 Мир Белогорья | EPG=5830 | streams=2 | alive=2
-  001. http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
-  002. http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+  001. http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
+  002. http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 Москва 24 | EPG=334 | streams=2 | alive=2
   001. https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
   002. https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 Надежда (720p) | EPG=1732 | streams=2 | alive=2
-  001. https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-  002. https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+  001. https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+  002. https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 Нижний Новгород 24 | EPG=1757 | streams=2 | alive=2
-  001. https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
-  002. https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+  001. https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+  002. https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 Россия 1 | EPG=711 | streams=2 | alive=2
   001. https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
   002. https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-Россия-Культура S | EPG=1757 | streams=2 | alive=2
-  001. https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-  002. https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
 РТР-Планета S | EPG=675 | streams=2 | alive=2
-  001. https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
+  001. https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
   002. https://player.smotrim.ru/iframe/stream/live_id/63251
 Север | EPG=7690 | streams=2 | alive=2
-  001. https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-  002. https://live.mediacdn.ru/sr1/sever/playlist.m3u8
+  001. https://live.mediacdn.ru/sr1/sever/playlist.m3u8
+  002. https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 Соловьев Live | EPG=13 | streams=2 | alive=2
   001. https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
   002. https://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1
@@ -220,6 +214,9 @@ Vmeste-RF (576p) [Geo-blocked] | EPG=8389 | streams=2 | alive=2
 Тамыр (Уфа) | EPG=2440 | streams=2 | alive=2
   001. https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
   002. https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+Channel 12 (576p) [Geo-blocked] | EPG=2670 | streams=2 | alive=1
+  001. https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+  002. https://streaming.thestream.cyou/live/7004.m3u8
 Channel 4 (1080p) | EPG=Channel.4.HD.be | streams=2 | alive=1
   001. http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
   002. https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
@@ -232,15 +229,15 @@ Doctor (576p) | EPG=T.HD.al | streams=2 | alive=1
 Dom kino (576p) | EPG=Dom.Kino.cz | streams=2 | alive=1
   001. http://185.121.1.163:8083/DomKino/index.m3u8
   002. http://88.212.15.50/live/test_dom_kino/playlist.m3u8
+Enisey (576p) | EPG=8389 | streams=2 | alive=1
+  001. http://tshift-1.telecoma.tv/enisei/index.m3u8
+  002. https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 Kineko (576p) | EPG=8389 | streams=2 | alive=1
   001. http://185.121.1.163:8083/Kineko/index.m3u8
   002. http://31.148.48.15/Kineko_HD/index.m3u8
 Mosfilm Gold Collection (576p) | EPG=8389 | streams=2 | alive=1
   001. http://185.121.1.163:8083/Mosfilm/index.m3u8
   002. http://31.222.235.15/mosfilm/index.m3u8
-Radost Moya (576p) | EPG=T.HD.al | streams=2 | alive=1
-  001. https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-  002. http://31.148.48.15/Radost_moya/index.m3u8
 RTVi (576p) | EPG=2401 | streams=2 | alive=1
   001. https://shift03.isp.bg/RTVi/index.m3u8
   002. https://s70378.cdn.ngenix.net/rtvi/index.m3u8
@@ -250,7 +247,7 @@ Russkiy roman (576p) | EPG=SK.HD.ba | streams=2 | alive=1
 Sankt-Peterburg HD (720p) | EPG=8389 | streams=2 | alive=1
   001. https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
   002. http://31.148.48.15/Sankt_Peterburg/index.m3u8
-Seven (576p) | EPG=8389 | streams=2 | alive=1
+Seven | EPG=8389 | streams=2 | alive=1
   001. https://i.mjh.nz/.r/seven-syd.m3u8
   002. http://31.148.48.15/7TV/index.m3u8
 Smile TV (720p) | EPG=Smile.TV.cy | streams=2 | alive=1
@@ -265,9 +262,6 @@ Telecafe (576p) | EPG=Telecafe.cz | streams=2 | alive=1
 Unknown Russia HD (1080p) | EPG=8500 | streams=2 | alive=1
   001. http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
   002. https://cdn.ntv.ru/unknown_russia/playlist.m3u8
-VIVA Russia (1080p) | EPG=VIVA.cz | streams=2 | alive=1
-  001. https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
-  002. https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
 Vremya (576p) | EPG=Vremya.cz | streams=2 | alive=1
   001. https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
   002. http://88.212.15.50/live/test_vremya/playlist.m3u8
@@ -296,13 +290,13 @@ Vremya (576p) | EPG=Vremya.cz | streams=2 | alive=1
   001. https://vod.tuva.ru/nauka2/index.m3u8
   002. http://31.148.48.15/Nauka_2.0/index.m3u8
 НТВ S | EPG=162 | streams=2 | alive=1
-  001. https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+  001. https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
   002. http://ott-cdn.ucom.am/s17/index.m3u8
 ОТР S | EPG=1757 | streams=2 | alive=1
   001. https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
   002. https://streaming.televizor-24-tochka.ru/live/12.m3u8
 Первый канал | EPG=146 | streams=2 | alive=1
-  001. http://178.217.49.7/1/index.m3u8
+  001. https://streaming.thestream.cyou/live/210.m3u8
   002. https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 РБК | EPG=743 | streams=2 | alive=1
   001. http://online-video.rbc.ru/online2/rbctv.m3u8
@@ -314,16 +308,16 @@ Vremya (576p) | EPG=Vremya.cz | streams=2 | alive=1
   001. https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
   002. https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8
 Сибирь 24 | EPG=9079 | streams=2 | alive=1
-  001. https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
+  001. https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
   002. https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
 СТС S | EPG=79 | streams=2 | alive=1
-  001. https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+  001. http://tshift-1.telecoma.tv/sts/index.m3u8
   002. http://ott-cdn.ucom.am/s52/04.m3u8
 ТВ-3 S | EPG=698 | streams=2 | alive=1
   001. https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
   002. https://streaming.televizor-24-tochka.ru/live/18.m3u8
 ТВ Центр S | EPG=698 | streams=2 | alive=1
-  001. https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+  001. https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
   002. http://ott-cdn.ucom.am/s54/index.m3u8
 ТНТ S | EPG=353 | streams=2 | alive=1
   001. https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
@@ -349,12 +343,12 @@ Poehali! (576p) | EPG=Poehali.cz | streams=2 | alive=0
 Travel+Adventure HD (1080p) | EPG=1035 | streams=2 | alive=0
   001. http://77.232.131.211/TravelAdventureHD/index.m3u8
   002. http://31.148.48.15/Travel_Adventure_HD/index.m3u8
-Univer TV (1080p) | EPG=5600 | streams=2 | alive=0
-  001. https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
-  002. https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 Vital Drive | EPG=8389 | streams=2 | alive=0
   001. https://autopilot.catcast.tv/content/37909/index.m3u8
   002. https://tv.a21network.ru/stream/37909/index.m3u8
+VIVA Russia (1080p) | EPG=VIVA.cz | streams=2 | alive=0
+  001. https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+  002. https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
 Мир +4 (540p) [Not 24/7] | EPG=726 | streams=2 | alive=0
   001. http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
   002. http://31.148.48.15/Mir/index.m3u8
@@ -510,7 +504,7 @@ Gubernia Samara (576p) | EPG=8389 | streams=1 | alive=1
 Home 4K | EPG=2745 | streams=1 | alive=1
   001. http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 Hope Channel Russia (720p) | EPG=8389 | streams=1 | alive=1
-  001. https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+  001. https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 Horoshee Kino (720p) | EPG=8389 | streams=1 | alive=1
   001. https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 Huzur TV (1080p) | EPG=8017 | streams=1 | alive=1
@@ -573,6 +567,8 @@ Muzhskoe kino (576p) | EPG=8389 | streams=1 | alive=1
   001. http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 Muzhskoy HD (1080p) | EPG=SK.HD.ba | streams=1 | alive=1
   001. https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+Muzyka 1 [Not 24/7] | EPG=9180 | streams=1 | alive=1
+  001. https://kino-1.catcast.tv/content/37745/index.m3u8
 Muzyka Kino [Not 24/7] | EPG=MuzykaKino.ru@International | streams=1 | alive=1
   001. https://kino-1.catcast.tv/content/37739/index.m3u8
 Nasha Tema (1080p) | EPG=8389 | streams=1 | alive=1
@@ -601,6 +597,8 @@ NTV-Hit (576p) | EPG=8017 | streams=1 | alive=1
   001. http://178.134.1.158:8081/ntvhit/index.m3u8
 NTV Mir (576p) | EPG=8017 | streams=1 | alive=1
   001. https://streaming.thestream.cyou/live/213.m3u8
+NTV Sledstviye veli (1080p) [Geo-blocked] | EPG=8017 | streams=1 | alive=1
+  001. https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 NVK Sakha (1080p) | EPG=NVKSakha.ru | streams=1 | alive=1
   001. https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 Okhota i rybalka (576p) | EPG=2419 | streams=1 | alive=1
@@ -627,6 +625,8 @@ Prima (1080p) | EPG=Prima.cz | streams=1 | alive=1
   001. https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 Pro Business (240p) | EPG=2615 | streams=1 | alive=1
   001. https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+Prosveshchenie (576p) | EPG=8389 | streams=1 | alive=1
+  001. http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 Radio 1 (720p) [Geo-blocked] | EPG=Radio.1.cz | streams=1 | alive=1
   001. https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
 Radio Rossii (720p) | EPG=Radio.dk | streams=1 | alive=1
@@ -638,7 +638,7 @@ Red Line (480p) | EPG=311 | streams=1 | alive=1
 Rossiya 1 Vainah (480p) | EPG=9180 | streams=1 | alive=1
   001. https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 RT Documentary (1080p) | EPG=2295 | streams=1 | alive=1
-  001. https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+  001. https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 RTG int. | EPG=648 | streams=1 | alive=1
   001. http://213.91.179.28:8000/play/a0bw
 S1 (1080p) | EPG=S1.ch | streams=1 | alive=1
@@ -673,12 +673,14 @@ Soyuzny (576p) | EPG=Soyuz.cz | streams=1 | alive=1
   001. https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 Spas (576p) | EPG=Spas.ru@SD | streams=1 | alive=1
   001. https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+Sportivnyy (1080p) | EPG=2269 | streams=1 | alive=1
+  001. https://live-3.otcnet.ru/sportivny/index.m3u8
 Star Cinema | EPG=2145 | streams=1 | alive=1
   001. https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 Star Family (1080p) | EPG=2400 | streams=1 | alive=1
   001. https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 Strana FM (720p) | EPG=T.HD.al | streams=1 | alive=1
-  001. https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+  001. http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 STS Love (720p) | EPG=8389 | streams=1 | alive=1
   001. https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 Surgut 24 | EPG=2615 | streams=1 | alive=1
@@ -701,6 +703,8 @@ The Explorers (1080p) | EPG=9082 | streams=1 | alive=1
   001. https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 TKR (720p) | EPG=T.HD.al | streams=1 | alive=1
   001. http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+TLC (1080p) | EPG=8162 | streams=1 | alive=1
+  001. http://217.113.17.129/Tlc/index.m3u8
 TNT4 (450p) | EPG=2343 | streams=1 | alive=1
   001. https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
 TNV-Planet (576p) | EPG=8389 | streams=1 | alive=1
@@ -791,8 +795,6 @@ Zvezda Plus HD (1080p) | EPG=8389 | streams=1 | alive=1
   001. https://ok.ru/video/1166706155179
 Министерство Идей | EPG=1757 | streams=1 | alive=1
   001. https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
-Мир | EPG=726 | streams=1 | alive=1
-  001. http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 Мир 24 (1080p) | EPG=2078 | streams=1 | alive=1
   001. http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 МТВ (Волгоград) (720p) [Not 24/7] | EPG=1757 | streams=1 | alive=1
@@ -821,6 +823,8 @@ Zvezda Plus HD (1080p) | EPG=8389 | streams=1 | alive=1
   001. https://vod.tuva.ru/friday/index.m3u8
 Радио Говорит Москва (Веб-камера) (720p) | EPG=1757 | streams=1 | alive=1
   001. https://video.govoritmoskva.ru/rufm/index.m3u8
+Россия-Культура S | EPG=1757 | streams=1 | alive=1
+  001. https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 С1 (Сургут) (1080p) [Not 24/7] | EPG=9180 | streams=1 | alive=1
   001. https://sitv.ru/hls/stv.m3u8
 Самара ГИС (1080p) [Not 24/7] | EPG=6760 | streams=1 | alive=1
@@ -859,6 +863,8 @@ Zvezda Plus HD (1080p) | EPG=8389 | streams=1 | alive=1
   001. http://stream0.tv41.ru/live.m3u8
 Ювелирочка ТВ (576p) | EPG=1757 | streams=1 | alive=1
   001. https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+Якутия 24 | EPG=9185 | streams=1 | alive=1
+  001. https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 15+ Music (1080p) | EPG=9180 | streams=1 | alive=0
   001. https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
 1HD Music Television (1080p) | EPG=4037 | streams=1 | alive=0
@@ -1015,8 +1021,6 @@ NTV Law (576p) | EPG=8017 | streams=1 | alive=0
   001. https://cdn.ntv.ru/th_pravo/playlist.m3u8
 NTV Series (576p) | EPG=8017 | streams=1 | alive=0
   001. https://cdn.ntv.ru/th_serial/playlist.m3u8
-NTV Sledstviye veli (1080p) [Geo-blocked] | EPG=8017 | streams=1 | alive=0
-  001. https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 NTV Style (576p) | EPG=8017 | streams=1 | alive=0
   001. https://cdn.ntv.ru/th_style/playlist.m3u8
 NTV Vitrina (720p) | EPG=8017 | streams=1 | alive=0
@@ -1063,8 +1067,6 @@ Simferopol 24 | EPG=2615 | streams=1 | alive=0
   001. https://simf.1tvcrimea.ru/simferopol24.m3u8
 SONGTV Russia | EPG=2486 | streams=1 | alive=0
   001. https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
-Sportivnyy (1080p) | EPG=2269 | streams=1 | alive=0
-  001. https://live-3.otcnet.ru/sportivny/index.m3u8
 START Air (1080p) | EPG=6241 | streams=1 | alive=0
   001. http://176.118.197.101/START_AIR/index.m3u8
 Start Triumf (1080p) | EPG=2269 | streams=1 | alive=0
@@ -1171,11 +1173,9 @@ Zoo TV (576p) | EPG=8017 | streams=1 | alive=0
   001. https://air.tvk6.ru/tvk24/playlist.m3u8
 Тольятти 24 | EPG=1757 | streams=1 | alive=0
   001. https://tvtogliatti24.ru/hls/live1080/index.m3u8
-Якутия 24 | EPG=9185 | streams=1 | alive=0
-  001. https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
 News18 India Y | EPG=9180 | streams=13 | alive=2
-  001. https://www.youtube.com/@News18Marathi/live
-  002. https://www.youtube.com/@News18Telugu/live
+  001. https://www.youtube.com/@News18Telugu/live
+  002. https://www.youtube.com/@News18Marathi/live
   003. https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
   004. https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
   005. https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8
@@ -1187,49 +1187,58 @@ News18 India Y | EPG=9180 | streams=13 | alive=2
   011. https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
   012. https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8
   013. https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8
-NTV (576p) | EPG=2601 | streams=7 | alive=3
-  001. https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+NTV | EPG=2601 | streams=7 | alive=3
+  001. https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
   002. https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
-  003. https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
-  004. http://176.118.197.101/NTV/index.m3u8
-  005. http://45.153.24.78/NTV/index.m3u8
-  006. https://cdn.ntv.ru/ntv-spb/index.m3u8
-  007. http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
-Russia-1 +1 (1080p) | EPG=9180 | streams=6 | alive=5
-  001. http://109.207.243.18/2/index.m3u8
-  002. https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-  003. https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-  004. https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-  005. http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
-  006. http://176.118.197.101/RossiyaHD/index.m3u8
+  003. https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+  004. http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
+  005. http://176.118.197.101/NTV/index.m3u8
+  006. http://45.153.24.78/NTV/index.m3u8
+  007. https://cdn.ntv.ru/ntv-spb/index.m3u8
+Russia-1 +1 (1080p) | EPG=9180 | streams=6 | alive=4
+  001. https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+  002. https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+  003. https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+  004. http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+  005. http://176.118.197.101/RossiyaHD/index.m3u8
+  006. http://109.207.243.18/2/index.m3u8
 Mir (576p) | EPG=Kinomir.ch | streams=4 | alive=4
   001. http://45.153.24.78/MIR/index.m3u8
   002. http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-  003. https://tvcdn01.oktv.kz/tv/mir/index.m3u8
-  004. https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
+  003. https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
+  004. https://tvcdn01.oktv.kz/tv/mir/index.m3u8
+RT (720p) | EPG=2269 | streams=4 | alive=3
+  001. http://186.33.57.100:8000/play/a2sl/index.m3u8
+  002. http://212.5.144.156:8080/rt/index.m3u8
+  003. https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+  004. http://31.148.48.15/RT_HD/index.m3u8
 ABC News | EPG=ABC.News.ch | streams=3 | alive=3
   001. https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
   002. https://www.youtube.com/@abcnewsaustralia/live
   003. https://c.mjh.nz/abc-news.m3u8
 France 24 Y | EPG=2133 | streams=3 | alive=3
   001. https://www.youtube.com/france24english/live
-  002. https://www.youtube.com/c/france24english/live
-  003. https://www.youtube.com/c/FRANCE24/live
+  002. https://www.youtube.com/c/FRANCE24/live
+  003. https://www.youtube.com/c/france24english/live
 Moskva 24 (1080p) | EPG=2615 | streams=3 | alive=3
-  001. https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
-  002. https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
+  001. https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
+  002. https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
   003. https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 NHK WORLD JAPAN | EPG=1610 | streams=3 | alive=3
   001. https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
   002. https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
   003. https://www.youtube.com/channel/UCSPEjw8F2nQDtmUKPFNF7_A/live
+RT en Espanol (720p) | EPG=2269 | streams=3 | alive=3
+  001. https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8
+  002. https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8
+  003. https://streaming.thestream.cyou/live/46.m3u8
 TRT World | EPG=TRT.World.al | streams=3 | alive=3
   001. https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
   002. https://tv-trtworld.medya.trt.com.tr/master.m3u8
   003. https://www.youtube.com/channel/UC7fWeaHhqgM4Ry-RMpM2YYw/live
-Channel One (576p) | EPG=8090 | streams=3 | alive=1
-  001. http://178.217.49.7/1/index.m3u8
-  002. http://45.153.24.78/1TV/index.m3u8
+Channel One (576p) | EPG=8090 | streams=3 | alive=2
+  001. http://45.153.24.78/1TV/index.m3u8
+  002. http://178.217.49.7/1/index.m3u8
   003. http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 Muz-TV (576p) | EPG=9147 | streams=3 | alive=1
   001. http://185.121.1.163:8083/MUZTV/index.m3u8
@@ -1259,20 +1268,17 @@ BTB (1080p) | EPG=T.HD.al | streams=2 | alive=2
   001. https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
   002. https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8
 Center TV | EPG=8017 | streams=2 | alive=2
-  001. https://eu1.streams.gr:8081/centertv/index.m3u8
-  002. http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
+  001. http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
+  002. https://eu1.streams.gr:8081/centertv/index.m3u8
 Channel One Europa (1080p) | EPG=8090 | streams=2 | alive=2
   001. https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
   002. https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 DD India Y | EPG=DDIndia.in | streams=2 | alive=2
-  001. https://www.youtube.com/DDIndia/live
-  002. https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
-Discovery Channel (1080p) | EPG=325 | streams=2 | alive=2
-  001. https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-  002. http://217.113.17.129/Discovery/index.m3u8
+  001. https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
+  002. https://www.youtube.com/DDIndia/live
 ETV G | EPG=8017 | streams=2 | alive=2
-  001. http://sb.err.ee/live/etvpluss.m3u8
-  002. http://sb.err.ee/live/etv.m3u8
+  001. http://sb.err.ee/live/etv.m3u8
+  002. http://sb.err.ee/live/etvpluss.m3u8
 Euronews Italian Y | EPG=8090 | streams=2 | alive=2
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
   002. https://www.youtube.com/user/euronewsit/live
@@ -1289,8 +1295,8 @@ India Today Y | EPG=100036 | streams=2 | alive=2
   001. https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
   002. https://www.youtube.com/watch?v=sYZtOFzM78M
 Russia-K HD (1080p) | EPG=6185 | streams=2 | alive=2
-  001. https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
-  002. https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+  001. https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+  002. https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 Kuban 24 (480p) [Geo-blocked] | EPG=2615 | streams=2 | alive=2
   001. http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
   002. https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
@@ -1319,8 +1325,8 @@ U (720p) | EPG=8900 | streams=2 | alive=2
   001. http://178.134.1.158:8081/U/index.m3u8
   002. https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 WeatherNation | EPG=8389 | streams=2 | alive=2
-  001. http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d2cb7ac552e3773bc48982e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1028-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcca8395-396e-4be0-9049-564f29c5ac9b
-  002. https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+  001. https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+  002. http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d2cb7ac552e3773bc48982e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1028-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcca8395-396e-4be0-9049-564f29c5ac9b
 WION Y | EPG=wionews.com | streams=2 | alive=2
   001. https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live
   002. https://www.youtube.com/@WION/live
@@ -1333,9 +1339,6 @@ CBS News | EPG=8389 | streams=2 | alive=1
 Euronews (720p) | EPG=EURONEWS.at | streams=2 | alive=1
   001. https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
   002. https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
-Exitosa (ex-Karibeña) | EPG=2347 | streams=2 | alive=1
-  001. http://190.93.224.42/EXITOSA/index.m3u8
-  002. http://187.102.210.46/KARIBENA/index.m3u8
 QVC | EPG=8099 | streams=2 | alive=1
   001. https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
   002. https://cdn-live1.qvc.jp/iPhone/1501/1501.m3u8
@@ -1393,6 +1396,9 @@ Chilevisión G | EPG=8389 | streams=2 | alive=0
 CNBC Indonesia | EPG=8090 | streams=2 | alive=0
   001. https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/chunklist.m3u8
   002. https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
+Exitosa (ex-Karibeña) | EPG=2347 | streams=2 | alive=0
+  001. http://187.102.210.46/KARIBENA/index.m3u8
+  002. http://190.93.224.42/EXITOSA/index.m3u8
 Russia-1 +2 (1080p) | EPG=7232 | streams=1 | alive=1
   001. https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
 Russia-1 +3 (1080p) | EPG=9180 | streams=1 | alive=1
@@ -1589,8 +1595,6 @@ AlphaTV | EPG=2067 | streams=1 | alive=1
   001. https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 Alto Adige Tv | EPG=8017 | streams=1 | alive=1
   001. https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
-Altyn Asyr | EPG=T.HD.al | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch001.m3u8
 ALWifak News TV | EPG=8017 | streams=1 | alive=1
   001. http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 AM Terni Television | EPG=8389 | streams=1 | alive=1
@@ -1623,6 +1627,8 @@ Antenna Sud Extra | EPG=8389 | streams=1 | alive=1
   001. https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8
 Apostol TV | EPG=8017 | streams=1 | alive=1
   001. https://live.apostoltv.hu/live/playlist.m3u8
+Arabica TV | EPG=8017 | streams=1 | alive=1
+  001. http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 ARD Alpha G | EPG=8024 | streams=1 | alive=1
   001. https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 Argentina 12 Y | EPG=9180 | streams=1 | alive=1
@@ -1633,18 +1639,12 @@ Arirang World | EPG=2461 | streams=1 | alive=1
   001. http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 Aristanis SuperTv | EPG=2011 | streams=1 | alive=1
   001. https://video2.azotosolutions.com:1936/supertvoristano/supertvoristano/playlist.m3u8
-ARKADAG | EPG=- | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch000.m3u8
 Arkhyz 24 (1080p) | EPG=2615 | streams=1 | alive=1
   001. https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 Arktika 24 (1080p) | EPG=2615 | streams=1 | alive=1
   001. https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 Arte Network Orler | EPG=5656 | streams=1 | alive=1
   001. https://tsw.streamingwebtv24.it:1936/artenetwork/artenetwork/playlist.m3u8
-AS3 Sport TV | EPG=8017 | streams=1 | alive=1
-  001. https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-Ashgabat | EPG=T.HD.al | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch006.m3u8
 AsianBox | EPG=AsianBox.mn | streams=1 | alive=1
   001. https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
 Asianet News Telugu Y | EPG=8389 | streams=1 | alive=1
@@ -1701,18 +1701,10 @@ BBC Food | EPG=1352 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 BBC Home | EPG=2745 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-BBC Radio 1Xtra | EPG=9180 | streams=1 | alive=1
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000
-BBC Radio 2 | EPG=BBC.Radio.2.be | streams=1 | alive=1
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000
-BBC Radio 3 | EPG=BBC.Radio.3.be | streams=1 | alive=1
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
-BBC Radio 4 | EPG=1352 | streams=1 | alive=1
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000
+BBC Radio 1 | EPG=9180 | streams=1 | alive=1
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000
 BBC Radio 4 Extra | EPG=BBC.Radio.4.Extra.be | streams=1 | alive=1
   001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_four_extra&bitrate=320000
-BBC Radio 5 Live | EPG=8389 | streams=1 | alive=1
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live&bitrate=320000
 BBC Radio 5 Sports Extra | EPG=2269 | streams=1 | alive=1
   001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000
 BBC Radio 6 Music | EPG=2351 | streams=1 | alive=1
@@ -1915,6 +1907,8 @@ Citizen TV | EPG=8017 | streams=1 | alive=1
   001. https://citizentv.co.ke/live
 Cittaceleste Tv | EPG=8017 | streams=1 | alive=1
   001. https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8
+City TV S | EPG=8017 | streams=1 | alive=1
+  001. https://tv.city.bg/play/tshls/citytv/index.m3u8
 CityTV (Belváros Lipótváros) | EPG=8017 | streams=1 | alive=1
   001. https://citytv.hu/playlist.m3u8
 CJB TV | EPG=8017 | streams=1 | alive=1
@@ -1939,6 +1933,8 @@ CNews D | EPG=8389 | streams=1 | alive=1
   001. https://www.dailymotion.com/video/x3b68jn
 CNN Portugal | EPG=2269 | streams=1 | alive=1
   001. https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
+CNN Prima News | EPG=CNN.Prima.News.cz | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
 COM Brasil | EPG=BR.at | streams=1 | alive=1
   001. https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 Comarca TV | EPG=8017 | streams=1 | alive=1
@@ -1971,6 +1967,8 @@ Crónica TV Y | EPG=8017 | streams=1 | alive=1
   001. https://www.youtube.com/c/cronicatv/live
 CS Film | EPG=CS.Film.cz | streams=1 | alive=1
   001. https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film
+CS Mystery | EPG=CS.Mystery.cz | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery
 CTV News Channel (中視新聞台) Y | EPG=8017 | streams=1 | alive=1
   001. https://www.youtube.com/watch?v=TCnaIE_SAtM
 CTV News Y | EPG=8017 | streams=1 | alive=1
@@ -2021,6 +2019,8 @@ Di TV | EPG=8017 | streams=1 | alive=1
   001. https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
 Di.Tv 80 | EPG=8017 | streams=1 | alive=1
   001. https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
+Digital Tv7 Benevento | EPG=8017 | streams=1 | alive=1
+  001. http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
 Dijlah TV | EPG=8017 | streams=1 | alive=1
   001. https://ghaasiflu.online/Dijlah/index.m3u8
 DikhTv Y | EPG=8017 | streams=1 | alive=1
@@ -2055,11 +2055,11 @@ duckTV | EPG=2254 | streams=1 | alive=1
   001. https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 Due Fantagenitori – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62b57a6752a0060008bc65cd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-DW | EPG=DW.HD.be | streams=1 | alive=1
+DW | EPG=DW.be | streams=1 | alive=1
   001. https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 DW Español S | EPG=8389 | streams=1 | alive=1
   001. https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
-DW العربية | EPG=DW.HD.be | streams=1 | alive=1
+DW العربية | EPG=DW.be | streams=1 | alive=1
   001. https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 E'live Brescia Tv | EPG=8017 | streams=1 | alive=1
   001. https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
@@ -2083,8 +2083,6 @@ EBS Plus 2 S | EPG=8389 | streams=1 | alive=1
   001. https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 Education TV | EPG=8017 | streams=1 | alive=1
   001. https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
-Egnatia | EPG=8389 | streams=1 | alive=1
-  001. https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
 El Destape Y | EPG=8389 | streams=1 | alive=1
   001. https://www.youtube.com/c/eldestapetv/live
 El País | EPG=8389 | streams=1 | alive=1
@@ -2269,6 +2267,8 @@ Globo Tv | EPG=8017 | streams=1 | alive=1
   001. https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
 Globovisión | EPG=Globovision.ve | streams=1 | alive=1
   001. http://181.78.8.199:8000/play/a09k/index.m3u8
+Globus Television | EPG=8389 | streams=1 | alive=1
+  001. https://cdn.cubws.com/live/globus.m3u8
 Glory Kickboxing Poland (720p) | EPG=GloryKickboxing.us | streams=1 | alive=1
   001. https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 Gnomi | EPG=gnomitv.gr | streams=1 | alive=1
@@ -2303,6 +2303,8 @@ HBO 3 (Poland) (1080p) | EPG=HBO.3.bg | streams=1 | alive=1
   001. http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 Heartland | EPG=3113 | streams=1 | alive=1
   001. https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
+Hero | EPG=8336 | streams=1 | alive=1
+  001. https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
 HGTV – Home & Garden Tv | EPG=2377 | streams=1 | alive=1
   001. https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
 High TV | EPG=8017 | streams=1 | alive=1
@@ -2429,6 +2431,10 @@ JIBS TV | EPG=8017 | streams=1 | alive=1
   001. http://123.140.197.22/stream/1/play.m3u8
 Jim | EPG=494 | streams=1 | alive=1
   001. https://live-fi.tvkaista.net/jim/live.m3u8?src=freetv
+JOJ Cinema | EPG=JOJ.Cinema.cz | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema
+JOJ Family S | EPG=Family.HD.al | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family
 Joy News Y | EPG=8389 | streams=1 | alive=1
   001. https://www.youtube.com/channel/UChd1DEecCRlxaa0-hvPACCw/live
 Jubbaland TV Y | EPG=8017 | streams=1 | alive=1
@@ -2511,6 +2517,8 @@ KVF Sjónvarp | EPG=KVFSjonvarp.fo | streams=1 | alive=1
   001. https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
 L1 S | EPG=9180 | streams=1 | alive=1
   001. http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
+La 8 Mediterráneo | EPG=8389 | streams=1 | alive=1
+  001. https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 La Tenda Tv | EPG=8017 | streams=1 | alive=1
   001. https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
 La tr3 Marsala | EPG=T.HD.al | streams=1 | alive=1
@@ -2539,6 +2547,8 @@ Le vite degli altri – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/653660b4295b840008a70ba3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 LenTV24 | EPG=8017 | streams=1 | alive=1
   001. https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
+Lepanto | EPG=8389 | streams=1 | alive=1
+  001. https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 Libertas TV | EPG=8017 | streams=1 | alive=1
   001. https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
 Lietuvos Rytas TV | EPG=8017 | streams=1 | alive=1
@@ -2637,8 +2647,6 @@ Metro Globe Network | EPG=8389 | streams=1 | alive=1
   001. https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
 Mir Kazakhstan (576p) | EPG=T.HD.al | streams=1 | alive=1
   001. http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
-Miras | EPG=- | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch003.m3u8
 Mirror Now Y | EPG=timesnownews.com | streams=1 | alive=1
   001. https://www.youtube.com/@mirrornow/live
 MM Somali TV Y | EPG=8017 | streams=1 | alive=1
@@ -2805,8 +2813,6 @@ NTV Kenya Y | EPG=8017 | streams=1 | alive=1
   001. https://www.youtube.com/c/NTVKenyaOnline/live
 Nuova Tv 1 | EPG=8017 | streams=1 | alive=1
   001. https://nuovatv.net:8443/tv/stream.m3u8
-Nuova Tv 2 | EPG=8017 | streams=1 | alive=1
-  001. https://nuovatv.net:8443/tv2/stream.m3u8
 Nuvola Tv | EPG=8017 | streams=1 | alive=1
   001. https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c.m3u8
 När-TV S | EPG=8017 | streams=1 | alive=1
@@ -2945,6 +2951,10 @@ Praha TV | EPG=PRAHA.TV.cz | streams=1 | alive=1
   001. https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
 Press TV French | EPG=8017 | streams=1 | alive=1
   001. https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+Prima Krimi | EPG=Prima.Krimi.cz | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi
+Prima MAX | EPG=Prima.MAX.cz | streams=1 | alive=1
+  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaMax
 Prima Tv Napoli | EPG=8017 | streams=1 | alive=1
   001. https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 PrimaFREE | EPG=8389 | streams=1 | alive=1
@@ -2967,8 +2977,6 @@ Qatar Television | EPG=8389 | streams=1 | alive=1
   001. https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 Qatar Television 2 | EPG=8389 | streams=1 | alive=1
   001. https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
-Qatar Television The Holy Quran | EPG=8389 | streams=1 | alive=1
-  001. https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 Qazaqstan | EPG=2569 | streams=1 | alive=1
   001. https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 Quarto Canale Flegreo | EPG=2269 | streams=1 | alive=1
@@ -3157,8 +3165,8 @@ RT Documentary English G | EPG=2295 | streams=1 | alive=1
   001. https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 RT Documentary Russian (1080p) | EPG=2295 | streams=1 | alive=1
   001. https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-RT Español G | EPG=2269 | streams=1 | alive=1
-  001. https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
+RTC Quarta Rete | EPG=2269 | streams=1 | alive=1
+  001. https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
 RTC Telecalabria | EPG=2269 | streams=1 | alive=1
   001. https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
 RTE News | EPG=2269 | streams=1 | alive=1
@@ -3433,12 +3441,8 @@ Teen Mom – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fc8c0d061100083946a9/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 Teenage Mutant Ninja Turtles – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619405c733e8000732d1fe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-TELE 10 Nayarit | EPG=9180 | streams=1 | alive=1
-  001. https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 Tele Abruzzo Tv | EPG=8017 | streams=1 | alive=1
   001. http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
-Tele Acras | EPG=8389 | streams=1 | alive=1
-  001. https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8
 Tele Bari | EPG=8389 | streams=1 | alive=1
   001. https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
 Tele Belluno | EPG=8389 | streams=1 | alive=1
@@ -3535,8 +3539,6 @@ Telestar1 | EPG=9180 | streams=1 | alive=1
   001. https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 Teleticino | EPG=8389 | streams=1 | alive=1
   001. https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
-Teleuniverso | EPG=8389 | streams=1 | alive=1
-  001. https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
 Televen | EPG=7255 | streams=1 | alive=1
   001. http://181.78.8.199:8000/play/a09j/index.m3u8
 Televisa Telenovelas | EPG=8389 | streams=1 | alive=1
@@ -3593,8 +3595,6 @@ Tingvarp | EPG=T.HD.al | streams=1 | alive=1
   001. https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3u8
 TJC | EPG=T.HD.al | streams=1 | alive=1
   001. https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
-TLC (1080p) | EPG=8162 | streams=1 | alive=1
-  001. http://217.113.17.129/Tlc/index.m3u8
 TLC Finland | EPG=8162 | streams=1 | alive=1
   001. https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 TLT Molise | EPG=8389 | streams=1 | alive=1
@@ -3607,8 +3607,6 @@ TNA Wrestling Channel (720p) | EPG=8389 | streams=1 | alive=1
   001. https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
 Today FM | EPG=100036 | streams=1 | alive=1
   001. https://live-bauerie.sharp-stream.com/TDAAC
-Russia Today G | EPG=100036 | streams=1 | alive=1
-  001. https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 TOP Barca (1080p) | EPG=5118 | streams=1 | alive=1
   001. https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 Top Gear – Pluto TV | EPG=8017 | streams=1 | alive=1
@@ -3659,6 +3657,8 @@ TRT Müzik | EPG=3924 | streams=1 | alive=1
   001. https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 TRT Türk | EPG=2951 | streams=1 | alive=1
   001. https://tv-trtturk.medya.trt.com.tr/master.m3u8
+TRT Çocuk | EPG=3896 | streams=1 | alive=1
+  001. https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 True Crime S | EPG=8389 | streams=1 | alive=1
   001. https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
 TSD Tv Arezzo(Tele San Domenico) | EPG=8017 | streams=1 | alive=1
@@ -3705,8 +3705,6 @@ TV Cultura | EPG=8017 | streams=1 | alive=1
   001. https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 TV Câmara | EPG=8017 | streams=1 | alive=1
   001. https://stream3.camara.gov.br/tv1/manifest.m3u8
-TV Eger | EPG=8017 | streams=1 | alive=1
-  001. http://stream.tveger.hu:8010/live.m3u8
 TV Jadran | EPG=8017 | streams=1 | alive=1
   001. https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 TV Kujawy (576p) [Not 24/7] S | EPG=8017 | streams=1 | alive=1
@@ -3821,14 +3819,6 @@ TVSN | EPG=TVSN.au | streams=1 | alive=1
   001. https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
 Twoja.TV (1080p) | EPG=Twoja.TV.cz | streams=1 | alive=1
   001. https://stream.twoja.tv/ttv_hls/live.m3u8
-Türkmen Owazy | EPG=8389 | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch005.m3u8
-Türkmen Sporty | EPG=2269 | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch004.m3u8
-Türkmenistan | EPG=8389 | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch007.m3u8
-UBC TV | EPG=8017 | streams=1 | alive=1
-  001. https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 UBS (720p) | EPG=2670 | streams=1 | alive=1
   001. https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8
 UCV Televisión | EPG=8389 | streams=1 | alive=1
@@ -3877,8 +3867,6 @@ VH1+ Rock! – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4173e34fd50007534542/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 Viaggi – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c923944207be0007fd0887/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-Viaplay TV | EPG=8017 | streams=1 | alive=1
-  001. https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv
 Viasat 6 | EPG=2351 | streams=1 | alive=1
   001. http://88.212.7.14/live/viasat6/index.m3u8
 Viasat Explore Classic (720p) | EPG=521 | streams=1 | alive=1
@@ -3905,8 +3893,6 @@ Virgin Media 4 | EPG=2422 | streams=1 | alive=1
   001. https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_four/index.m3u8
 Virgin Radio TV G | EPG=8017 | streams=1 | alive=1
   001. https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8
-Vizion Plus | EPG=Vizion.+.HD.al | streams=1 | alive=1
-  001. https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 Vocea Basarabiei | EPG=8389 | streams=1 | alive=1
   001. https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
 Voice of Lebanon | EPG=8389 | streams=1 | alive=1
@@ -3947,8 +3933,6 @@ XSport S | EPG=2269 | streams=1 | alive=1
   001. http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 Yahoo! Finance | EPG=8389 | streams=1 | alive=1
   001. https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
-Yaslyk | EPG=- | streams=1 | alive=1
-  001. https://alpha.tv.online.tm/hls/ch002.m3u8
 Yu-Gi-Oh! – Pluto TV | EPG=8017 | streams=1 | alive=1
   001. https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb82e24e83e70008ab735f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 Zagros TV | EPG=8017 | streams=1 | alive=1
@@ -4107,6 +4091,8 @@ Alpo TV | EPG=8017 | streams=1 | alive=0
   001. https://5d00db0e0fcd5.streamlock.net/7236/7236/playlist.m3u8
 Alsat M S G | EPG=Alsat.M.al | streams=1 | alive=0
   001. https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8
+Altyn Asyr | EPG=T.HD.al | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch001.m3u8
 Alþingi | EPG=Althingi.is | streams=1 | alive=0
   001. https://althingi-live.secure.footprint.net/althingi/live/index.m3u8
 AMC G | EPG=2376 | streams=1 | alive=0
@@ -4119,10 +4105,10 @@ Antenna 3 Massa | EPG=8389 | streams=1 | alive=0
   001. https://media2021.rtvweb.com/antenna3massa/a3/playlist.m3u8
 Antenna 3 Veneto Nord Est | EPG=8389 | streams=1 | alive=0
   001. https://59d7d6f47d7fc.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8
-Arabica TV | EPG=8017 | streams=1 | alive=0
-  001. http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 Aragón TV S | EPG=8017 | streams=1 | alive=0
   001. https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
+ARKADAG | EPG=- | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch000.m3u8
 Armenia 1 | EPG=Armenia.1.be | streams=1 | alive=0
   001. https://ifl01eu-new.bozztv.com/am1abr/index.m3u8
 Armenia TV S | EPG=8017 | streams=1 | alive=0
@@ -4133,6 +4119,10 @@ Arte Belgique G | EPG=5656 | streams=1 | alive=0
   001. https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
 Aryen TV | EPG=8017 | streams=1 | alive=0
   001. https://aryen.tv/live/tv/playlist.m3u8
+AS3 Sport TV | EPG=8017 | streams=1 | alive=0
+  001. https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+Ashgabat | EPG=T.HD.al | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch006.m3u8
 Atreseries S | EPG=Atreseries.es | streams=1 | alive=0
   001. http://181.78.109.48:8000/play/a00l/index.m3u8
 ATV | EPG=2067 | streams=1 | alive=0
@@ -4165,8 +4155,16 @@ BBC One G | EPG=8090 | streams=1 | alive=0
   001. https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8
 BBC Parliament S G | EPG=8389 | streams=1 | alive=0
   001. https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.m3u8
-BBC Radio 1 | EPG=9180 | streams=1 | alive=0
-  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000
+BBC Radio 1Xtra | EPG=9180 | streams=1 | alive=0
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000
+BBC Radio 2 | EPG=BBC.Radio.2.be | streams=1 | alive=0
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000
+BBC Radio 3 | EPG=BBC.Radio.3.be | streams=1 | alive=0
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
+BBC Radio 4 | EPG=1352 | streams=1 | alive=0
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000
+BBC Radio 5 Live | EPG=8389 | streams=1 | alive=0
+  001. https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live&bitrate=320000
 BBC Scotland S G | EPG=6598 | streams=1 | alive=0
   001. https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8
 BBC Three G | EPG=8389 | streams=1 | alive=0
@@ -4271,8 +4269,6 @@ Cine34 G | EPG=8904 | streams=1 | alive=0
   001. https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
 Cinema Segreto | EPG=2754 | streams=1 | alive=0
   001. https://minerva-cinemasegreto-1-it.samsung.wurl.tv/playlist.m3u8
-City TV S | EPG=8017 | streams=1 | alive=0
-  001. https://tv.city.bg/play/tshls/citytv/index.m3u8
 clan | EPG=Clan.TVE.cz | streams=1 | alive=0
   001. https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
 Classico – Rakuten TV | EPG=8017 | streams=1 | alive=0
@@ -4285,11 +4281,9 @@ CNC3 | EPG=3+.ch | streams=1 | alive=0
   001. https://sktv-forwarders.7m.pl/get.php?x=CNC3
 CNN Indonesia | EPG=8090 | streams=1 | alive=0
   001. http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
-CNN Prima News | EPG=CNN.Prima.News.cz | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
 Commedia – Rakuten TV | EPG=8017 | streams=1 | alive=0
   001. https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8
-Cool | EPG=Cool.TV.cz | streams=1 | alive=0
+Cool | EPG=Prima.COOL.SK.cz | streams=1 | alive=0
   001. http://141.94.193.53:80/Cool_HD/index.m3u8
 Cool TV | EPG=Cool.TV.cz | streams=1 | alive=0
   001. https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
@@ -4301,8 +4295,6 @@ Crime + Investigation Polsat (576i) S | EPG=7192 | streams=1 | alive=0
   001. http://92.114.85.87:8015/play/a00d/index.m3u8
 CS History | EPG=CS.History.cz | streams=1 | alive=0
   001. https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History
-CS Mystery | EPG=CS.Mystery.cz | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery
 CStar | EPG=CSTAR.be | streams=1 | alive=0
   001. http://145.239.5.177/361/index.m3u8
 CTV 2 | EPG=8017 | streams=1 | alive=0
@@ -4323,8 +4315,6 @@ DeporTV | EPG=8017 | streams=1 | alive=0
   001. https://5fb24b460df87.streamlock.net/live-cont.ar/deportv/playlist.m3u8
 Di.Tv 92 | EPG=8017 | streams=1 | alive=0
   001. https://media2021.rtvweb.com/di_tv_92/live/playlist.m3u8
-Digital Tv7 Benevento | EPG=8017 | streams=1 | alive=0
-  001. http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
 Dijlah Tarab | EPG=T.HD.al | streams=1 | alive=0
   001. https://ghaasiflu.online/tarab/tracks-v1a1/playlist.m3u8
 Divinity G | EPG=Divinity.es | streams=1 | alive=0
@@ -4369,6 +4359,8 @@ Echo24 (720p) | EPG=Echo24.cz | streams=1 | alive=0
   001. https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 EEN | EPG=EEN.be | streams=1 | alive=0
   001. https://live-vrt.rabah.net/groupc/live/8edf3bdf-7db3-41c3-a318-72cb7f82de66/live_aes.isml/playlist.m3u8
+Egnatia | EPG=8389 | streams=1 | alive=0
+  001. https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
 El 33 G | EPG=8389 | streams=1 | alive=0
   001. https://directes-tv-cat.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
 El Nueve | EPG=8389 | streams=1 | alive=0
@@ -4489,8 +4481,6 @@ GDS | EPG=2561 | streams=1 | alive=0
   001. http://31.146.5.178:8087/play/a00a/index.m3u8
 Giovanni Paolo Tv | EPG=8017 | streams=1 | alive=0
   001. https://media2021.rtvweb.com/giovannipaolotv/web/chunklist_w663456797.m3u8
-Globus Television | EPG=8389 | streams=1 | alive=0
-  001. https://cdn.cubws.com/live/globus.m3u8
 Grande Fratello Vip Regia 1 S G | EPG=9180 | streams=1 | alive=0
   001. https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b7)/manifest.mpd
 Grande Fratello Vip Regia 2 S G | EPG=8389 | streams=1 | alive=0
@@ -4505,8 +4495,6 @@ Hawe TV Vitebsk S | EPG=8017 | streams=1 | alive=0
   001. http://95.46.208.8:26259/nashe
 Hegyvidék TV (Buda TV) | EPG=8017 | streams=1 | alive=0
   001. http://budatv.streaming.aiproduction.hu/playlist.m3u
-Hero | EPG=8336 | streams=1 | alive=0
-  001. https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
 Hipodromo de las Americas | EPG=8103 | streams=1 | alive=0
   001. http://wms30.tecnoxia.com/soelvi/abr_soelvi/playlist.m3u8
 History (Poland) (576i) S | EPG=2351 | streams=1 | alive=0
@@ -4565,10 +4553,6 @@ Izaura TV G | EPG=8017 | streams=1 | alive=0
   001. http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
 Jazz TV | EPG=8017 | streams=1 | alive=0
   001. https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
-JOJ Cinema | EPG=JOJ.Cinema.cz | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema
-JOJ Family S | EPG=Family.HD.al | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family
 JTV TV | EPG=8017 | streams=1 | alive=0
   001. https://61ff3340258d2.streamlock.net/jtv_live/myStream/playlist.m3u8
 K1 | EPG=2100 | streams=1 | alive=0
@@ -4611,8 +4595,6 @@ La 2 (Catalunya) | EPG=La.2.Catalunya.es | streams=1 | alive=0
   001. https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 La 5 G | EPG=5.HD.be | streams=1 | alive=0
   001. https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
-La 8 Mediterráneo | EPG=8389 | streams=1 | alive=0
-  001. https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 La Nuova Tv | EPG=8017 | streams=1 | alive=0
   001. https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
 La Otra | EPG=La.Otra.es | streams=1 | alive=0
@@ -4627,8 +4609,6 @@ Las Estrellas | EPG=Las.Estrellas.ch | streams=1 | alive=0
   001. https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 LCI | EPG=LCI.be | streams=1 | alive=0
   001. http://145.239.5.177/368/index.m3u8
-Lepanto | EPG=8389 | streams=1 | alive=0
-  001. https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Culture",Russia-K (576p) | EPG=2351 | streams=1 | alive=0
   001. https://streaming.televizor-24-tochka.ru/live/9.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 (Russia) (576p) | EPG=2351 | streams=1 | alive=0
@@ -4705,6 +4685,8 @@ Minformo Tv | EPG=8017 | streams=1 | alive=0
   001. https://5db313b643fd8.streamlock.net:443/MinformoTV/MinformoTV/playlist.m3u8
 Minimax. | EPG=Minimax.cz | streams=1 | alive=0
   001. http://141.94.193.53:80/Minimax/index.m3u8
+Miras | EPG=- | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch003.m3u8
 MONDO TV KIDS | EPG=8017 | streams=1 | alive=0
   001. https://mondotv-mondotvkids-1-it.samsung.wurl.tv/playlist.m3u8
 Motor1TV | EPG=8017 | streams=1 | alive=0
@@ -4793,6 +4775,8 @@ NTV (Russia) +7 (576p) | EPG=8017 | streams=1 | alive=0
   001. https://cdn.ntv.ru/ntv7/playlist.m3u8
 NTV G | EPG=8017 | streams=1 | alive=0
   001. https://cdn1tlinkgo.tlink.cl/ntvhd/mono.m3u8
+Nuova Tv 2 | EPG=8017 | streams=1 | alive=0
+  001. https://nuovatv.net:8443/tv2/stream.m3u8
 Nuova TV Nazionale | EPG=8017 | streams=1 | alive=0
   001. https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8
 O! International (720p) | EPG=8389 | streams=1 | alive=0
@@ -4849,10 +4833,6 @@ Pos TV | EPG=8017 | streams=1 | alive=0
   001. https://live.postv.media/stream/index.m3u8
 Press TV | EPG=8017 | streams=1 | alive=0
   001. https://cdnlive.presstv.ir/cdnlive/smil:cdnlive.smil/playlist.m3u8
-Prima Krimi | EPG=Prima.Krimi.cz | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi
-Prima MAX | EPG=Prima.MAX.cz | streams=1 | alive=0
-  001. https://sktv.mxnticek.eu/new/stream.php?ch=PrimaMax
 Prima Tv Sicilia | EPG=8017 | streams=1 | alive=0
   001. https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 Primantenna Torino | EPG=8389 | streams=1 | alive=0
@@ -4863,6 +4843,8 @@ Puntland TV S | EPG=8017 | streams=1 | alive=0
   001. http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8
 Putnok Városi TV | EPG=8017 | streams=1 | alive=0
   001. http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8
+Qatar Television The Holy Quran | EPG=8389 | streams=1 | alive=0
+  001. https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 QazSport | EPG=7509 | streams=1 | alive=0
   001. http://stream.mcquack.net/72/index.m3u8
 QVC Beauty S | EPG=8099 | streams=1 | alive=0
@@ -4969,8 +4951,6 @@ RSI La 1 | EPG=RSI.La.1.ch | streams=1 | alive=0
   001. http://190.2.155.162/RSI1/index.m3u8
 RSI La 2 | EPG=RSI.LA.2.ch | streams=1 | alive=0
   001. http://190.2.155.162/RSI2/index.m3u8
-RTC Quarta Rete | EPG=2269 | streams=1 | alive=0
-  001. https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
 RTHK TV 32 | EPG=8017 | streams=1 | alive=0
   001. https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 RTI Calabria | EPG=2269 | streams=1 | alive=0
@@ -5021,7 +5001,7 @@ Rustavi 2 | EPG=4291 | streams=1 | alive=0
   001. http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 Ryongnamsan TV | EPG=8017 | streams=1 | alive=0
   001. https://kctv.koryofront.org/stream/ryongnamsan/index.m3u8
-S4C G | EPG=S4C.HD.be | streams=1 | alive=0
+S4C G | EPG=S4C.be | streams=1 | alive=0
   001. https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
 Sama Dubai | EPG=SamaDubai.ae | streams=1 | alive=0
   001. https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8
@@ -5147,8 +5127,12 @@ tdp | EPG=T.HD.al | streams=1 | alive=0
   001. https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 Tec TV | EPG=8017 | streams=1 | alive=0
   001. https://tv.initium.net.ar:3939/live/tectvmainlive.m3u8
+TELE 10 Nayarit | EPG=9180 | streams=1 | alive=0
+  001. https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 Tele A | EPG=8389 | streams=1 | alive=0
   001. https://lostream.it/hls/telea/video.m3u8
+Tele Acras | EPG=8389 | streams=1 | alive=0
+  001. https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8
 Tele Arena | EPG=8389 | streams=1 | alive=0
   001. https://5e73cf528f404.streamlock.net/TeleArena/TeleArena.stream/playlist.m3u8
 Tele Club Italia | EPG=8389 | streams=1 | alive=0
@@ -5251,6 +5235,8 @@ Teletoon+ HD (1080i) | EPG=9180 | streams=1 | alive=0
   001. http://92.114.85.87:8009/play/a006/index.m3u8
 Teletubbies | EPG=8389 | streams=1 | alive=0
   001. https://dhx-teletubbies-2-it.samsung.wurl.tv/playlist.m3u8
+Teleuniverso | EPG=8389 | streams=1 | alive=0
+  001. https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
 Televallo Trapani | EPG=2011 | streams=1 | alive=0
   001. https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8
 Telewizja Relax (1080p) | EPG=8389 | streams=1 | alive=0
@@ -5277,7 +5263,7 @@ Tirol TV G | EPG=8017 | streams=1 | alive=0
   001. https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 TJB TV | EPG=8017 | streams=1 | alive=0
   001. http://1.245.74.5:1935/live/tv/.m3u8
-TMC | EPG=TMC.be | streams=1 | alive=0
+TMC | EPG=TMC.HD.be | streams=1 | alive=0
   001. http://151.80.18.177:86/TMC/index.m3u8
 TNT4 (576p) | EPG=2343 | streams=1 | alive=0
   001. http://176.118.197.101/TNT4/index.m3u8
@@ -5307,8 +5293,6 @@ TRT Spor 2 G | EPG=2269 | streams=1 | alive=0
   001. https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 TRT Spor G | EPG=2269 | streams=1 | alive=0
   001. https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-TRT Çocuk | EPG=3896 | streams=1 | alive=0
-  001. https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 TTT | EPG=T.HD.al | streams=1 | alive=0
   001. https://sktv-forwarders.7m.pl/get.php?x=TTT
 Turkmeneli TV | EPG=8017 | streams=1 | alive=0
@@ -5323,6 +5307,8 @@ Tv Campi Flegrei | EPG=8017 | streams=1 | alive=0
   001. https://tv.radiosaiuz.com:3836/live/campiflegreilive.m3u8
 TV Chile G | EPG=8017 | streams=1 | alive=0
   001. https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8
+TV Eger | EPG=8017 | streams=1 | alive=0
+  001. http://stream.tveger.hu:8010/live.m3u8
 TV Jūrmala | EPG=8017 | streams=1 | alive=0
   001. https://air.star.lv/TV_Jurmala_multistream/index.m3u8
 TV Okazje (576i) S | EPG=8017 | streams=1 | alive=0
@@ -5393,6 +5379,14 @@ Télé Québec | EPG=8389 | streams=1 | alive=0
   001. https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8
 Télé Tchad S | EPG=T.HD.al | streams=1 | alive=0
   001. https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
+Türkmen Owazy | EPG=8389 | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch005.m3u8
+Türkmen Sporty | EPG=2269 | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch004.m3u8
+Türkmenistan | EPG=8389 | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch007.m3u8
+UBC TV | EPG=8017 | streams=1 | alive=0
+  001. https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 UChile TV | EPG=8017 | streams=1 | alive=0
   001. https://unlimited1-us.dps.live/uchiletv/uchiletv.smil/playlist.m3u8
 Umbria+ TRT | EPG=2269 | streams=1 | alive=0
@@ -5403,6 +5397,8 @@ VB33 | EPG=3+.ch | streams=1 | alive=0
   001. https://live.ipstream.it/vb33/vb33.stream/playlist.m3u8
 Venevisión | EPG=8389 | streams=1 | alive=0
   001. http://177.234.249.178:8888/VENEVISION/index.m3u8
+Viaplay TV | EPG=8017 | streams=1 | alive=0
+  001. https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv
 Viasat Epic Drama Poland (1080p) | EPG=2229 | streams=1 | alive=0
   001. http://92.114.85.87:8001/play/a00x/index.m3u8
 Viasat Explore | EPG=521 | streams=1 | alive=0
@@ -5425,6 +5421,8 @@ Vidusdaugavas Televīzija | EPG=8389 | streams=1 | alive=0
   001. https://straume.vdtv.lv/vdtv2/index.m3u8
 Vitebsk Telekanal | EPG=7755 | streams=1 | alive=0
   001. https://flu.vtv.by/tvt-non-by/tracks-v1a1/mono.m3u8
+Vizion Plus | EPG=Vizion.+.HD.al | streams=1 | alive=0
+  001. https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 VOX Music TV (1080p) | EPG=VOX.Music.TV.cz | streams=1 | alive=0
   001. http://92.114.85.87:8016/play/a00a/index.m3u8
 Vuemme Tv | EPG=8017 | streams=1 | alive=0
@@ -5451,6 +5449,8 @@ Xəzər Xəbər | EPG=XezerXeber.az | streams=1 | alive=0
   001. https://www.xezerxeber.az/stream/index.m3u8
 Yamato Animation | EPG=2011 | streams=1 | alive=0
   001. https://yamatovideo-yamatoanimation-1-it.samsung.wurl.tv/playlist.m3u8
+Yaslyk | EPG=- | streams=1 | alive=0
+  001. https://alpha.tv.online.tm/hls/ch002.m3u8
 Yle Teema Fem G | EPG=8389 | streams=1 | alive=0
   001. https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/index.m3u8
 Yle TV1 G | EPG=8017 | streams=1 | alive=0
